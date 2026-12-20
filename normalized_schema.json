@@ -1,0 +1,453 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.invalid/schemas/yugioh-rarity-shader-spec.schema.json",
+  "title": "Normalized Yu-Gi-Oh! Physical Rarity Shader Specification",
+  "type": "object",
+  "required": [
+    "analysis_scope",
+    "timeline",
+    "shared_shader_architecture",
+    "rarities",
+    "texture_inventory",
+    "rarity_layer_matrix",
+    "validation_plan",
+    "coding_agent_questions"
+  ],
+  "properties": {
+    "analysis_scope": {
+      "type": "object",
+      "required": [
+        "covered_rarities",
+        "total_rarities_count",
+        "input_files",
+        "source_json_document_count",
+        "root_source_status",
+        "scope_description",
+        "target_engine"
+      ],
+      "properties": {
+        "covered_rarities": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "uniqueItems": true
+        },
+        "total_rarities_count": { "type": "integer", "minimum": 0 },
+        "input_files": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "source_json_document_count": { "type": "integer", "minimum": 1 },
+        "root_source_status": {
+          "type": "string",
+          "enum": ["found", "reconstructed_missing_in_sources"]
+        },
+        "scope_description": { "type": "string", "minLength": 1 },
+        "target_engine": { "type": "string", "minLength": 1 }
+      },
+      "additionalProperties": true
+    },
+    "timeline": { "type": "array" },
+    "shared_shader_architecture": {
+      "type": "object",
+      "required": [
+        "one_modular_shader",
+        "coordinate_spaces",
+        "color_spaces",
+        "layer_order",
+        "common_layers",
+        "randomization",
+        "quality_tiers",
+        "debug_views"
+      ],
+      "properties": {
+        "one_modular_shader": { "const": true },
+        "coordinate_spaces": { "type": "object" },
+        "color_spaces": { "type": "object" },
+        "layer_order": { "type": "array", "items": { "type": "string" } },
+        "common_layers": {
+          "type": "object",
+          "required": ["security_hologram"],
+          "properties": {
+            "security_hologram": {
+              "type": "object",
+              "required": ["separate_from_rarity_presets", "affected_regions", "texture_mask", "preliminary"],
+              "properties": {
+                "separate_from_rarity_presets": { "const": true },
+                "affected_regions": {
+                  "type": "object",
+                  "required": ["security_hologram"],
+                  "properties": { "security_hologram": { "const": 1.0 } }
+                },
+                "texture_mask": { "type": "string" },
+                "preliminary": { "type": "boolean" }
+              }
+            }
+          }
+        },
+        "randomization": {
+          "type": "object",
+          "required": ["randomized_per_frame", "time_based_random"],
+          "properties": {
+            "randomized_per_frame": { "const": false },
+            "time_based_random": { "const": false }
+          }
+        },
+        "quality_tiers": {
+          "const": ["low", "medium", "high"]
+        },
+        "debug_views": { "type": "array", "items": { "type": "string" }, "minItems": 1 }
+      },
+      "additionalProperties": true
+    },
+    "rarities": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/rarity" },
+      "minItems": 1
+    },
+    "texture_inventory": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/$defs/inventoryEntry" }
+    },
+    "rarity_layer_matrix": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/$defs/enabledLayers" }
+    },
+    "validation_plan": {
+      "type": "object",
+      "required": ["schema", "validator", "checks", "visual_reference_priority"]
+    },
+    "coding_agent_questions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "merge_metadata": { "type": "object" }
+  },
+  "$defs": {
+    "normalizedValue": {
+      "type": ["number", "null"],
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "affectedRegions": {
+      "type": "object",
+      "required": [
+        "artwork",
+        "name",
+        "artwork_border",
+        "outer_border",
+        "background",
+        "stars",
+        "attribute",
+        "type_line",
+        "text_box",
+        "atk_def",
+        "security_hologram",
+        "full_surface"
+      ],
+      "properties": {
+        "artwork": { "$ref": "#/$defs/normalizedValue" },
+        "name": { "$ref": "#/$defs/normalizedValue" },
+        "artwork_border": { "$ref": "#/$defs/normalizedValue" },
+        "outer_border": { "$ref": "#/$defs/normalizedValue" },
+        "background": { "$ref": "#/$defs/normalizedValue" },
+        "stars": { "$ref": "#/$defs/normalizedValue" },
+        "attribute": { "$ref": "#/$defs/normalizedValue" },
+        "type_line": { "$ref": "#/$defs/normalizedValue" },
+        "text_box": { "$ref": "#/$defs/normalizedValue" },
+        "atk_def": { "$ref": "#/$defs/normalizedValue" },
+        "security_hologram": { "const": 0.0 },
+        "full_surface": { "$ref": "#/$defs/normalizedValue" }
+      },
+      "additionalProperties": { "$ref": "#/$defs/normalizedValue" }
+    },
+    "enabledLayers": {
+      "type": "object",
+      "required": [
+        "printed_base",
+        "dielectric_specular",
+        "foil_reflection",
+        "clear_coat",
+        "diffraction",
+        "directional_pattern",
+        "sparkles",
+        "emboss",
+        "normal_mapping",
+        "micro_normal",
+        "parallax",
+        "layered_artwork",
+        "metallic_text",
+        "full_surface_pattern",
+        "silver_foil_layer",
+        "gold_foil_layer",
+        "security_hologram"
+      ],
+      "additionalProperties": { "type": "boolean" }
+    },
+    "referenceSegment": {
+      "type": "object",
+      "required": ["file", "start", "end", "best_frames", "observation", "camera_motion", "card_motion", "light_motion", "evidence_strength"],
+      "properties": {
+        "file": { "type": "string" },
+        "start": { "type": "string" },
+        "end": { "type": "string" },
+        "best_frames": { "type": "array", "items": { "type": "string" } },
+        "observation": { "type": "string" },
+        "camera_motion": { "type": "string" },
+        "card_motion": { "type": "string" },
+        "light_motion": { "type": "string" },
+        "evidence_strength": { "$ref": "#/$defs/normalizedValue" }
+      },
+      "additionalProperties": true
+    },
+    "materialComponent": {
+      "type": "object",
+      "required": ["component", "status", "confidence", "notes"],
+      "properties": {
+        "component": { "type": "string" },
+        "status": { "type": "string", "enum": ["observed", "inferred", "unknown"] },
+        "confidence": { "$ref": "#/$defs/normalizedValue" },
+        "notes": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "angularResponse": {
+      "type": "object",
+      "required": [
+        "primary_dependencies",
+        "secondary_dependencies",
+        "view_dependent",
+        "light_dependent",
+        "half_vector_dependent",
+        "tangent_dependent",
+        "bitangent_dependent",
+        "response_description"
+      ],
+      "properties": {
+        "primary_dependencies": { "type": "array", "items": { "type": "string" } },
+        "secondary_dependencies": { "type": "array", "items": { "type": "string" } },
+        "view_dependent": { "type": "boolean" },
+        "light_dependent": { "type": "boolean" },
+        "half_vector_dependent": { "type": "boolean" },
+        "tangent_dependent": { "type": "boolean" },
+        "bitangent_dependent": { "type": "boolean" },
+        "response_description": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "pattern": {
+      "type": "object",
+      "required": [
+        "type",
+        "fixed_in_uv",
+        "randomized_per_frame",
+        "orientation_degrees",
+        "secondary_orientation_degrees",
+        "uv_scale",
+        "frequency",
+        "density",
+        "element_shape",
+        "deterministic_seed_required",
+        "notes"
+      ],
+      "properties": {
+        "type": { "type": "string" },
+        "fixed_in_uv": { "const": true },
+        "randomized_per_frame": { "const": false },
+        "orientation_degrees": { "type": ["number", "null"] },
+        "secondary_orientation_degrees": { "type": ["number", "null"] },
+        "uv_scale": {
+          "type": "array",
+          "items": { "type": "number" },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "frequency": { "type": ["number", "null"] },
+        "density": { "type": ["number", "null"] },
+        "element_shape": { "type": ["string", "null"] },
+        "deterministic_seed_required": { "type": "boolean" },
+        "notes": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "normalizedParameters": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": { "$ref": "#/$defs/normalizedValue" }
+    },
+    "scalarParameters": {
+      "type": "object",
+      "required": ["randomized_per_frame"],
+      "properties": {
+        "randomized_per_frame": { "const": false }
+      },
+      "additionalProperties": {
+        "type": ["number", "boolean", "string", "null"]
+      }
+    },
+    "texture": {
+      "type": "object",
+      "required": [
+        "texture_id",
+        "purpose",
+        "required",
+        "format_recommendation",
+        "color_space",
+        "bit_depth",
+        "mipmaps",
+        "wrap_mode",
+        "filter_mode",
+        "auto_generated",
+        "manual_authoring_required"
+      ],
+      "properties": {
+        "texture_id": { "type": "string", "minLength": 1 },
+        "purpose": { "type": "string", "minLength": 1 },
+        "required": { "type": "boolean" },
+        "format_recommendation": { "type": "string" },
+        "color_space": { "type": "string", "enum": ["sRGB", "Linear"] },
+        "bit_depth": { "type": "integer", "minimum": 1 },
+        "mipmaps": { "type": "boolean" },
+        "wrap_mode": { "type": "string" },
+        "filter_mode": { "type": "string" },
+        "auto_generated": { "type": "boolean" },
+        "manual_authoring_required": { "type": "boolean" },
+        "required_for_quality_levels": {
+          "type": "array",
+          "items": { "enum": ["low", "medium", "high"] },
+          "uniqueItems": true
+        },
+        "channel_mapping": { "type": "object" },
+        "explicit_lod": { "type": "boolean" },
+        "explicit_gradients": { "type": "boolean" },
+        "lod_strategy": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "qualityTier": {
+      "type": "object",
+      "required": ["enabled_layer_overrides", "parameter_overrides"],
+      "properties": {
+        "enabled_layer_overrides": {
+          "type": "object",
+          "additionalProperties": { "type": "boolean" }
+        },
+        "parameter_overrides": { "type": "object" }
+      },
+      "additionalProperties": false
+    },
+    "qualityOverrides": {
+      "type": "object",
+      "required": ["low", "medium", "high"],
+      "properties": {
+        "low": { "$ref": "#/$defs/qualityTier" },
+        "medium": { "$ref": "#/$defs/qualityTier" },
+        "high": { "$ref": "#/$defs/qualityTier" }
+      },
+      "additionalProperties": false
+    },
+    "metalBlock": {
+      "type": "object",
+      "required": ["color_linear", "reflectivity", "roughness", "opacity", "preliminary"],
+      "properties": {
+        "applicable": { "type": "boolean" },
+        "color_family": { "type": ["string", "null"] },
+        "color_linear": {
+          "oneOf": [
+            { "type": "null" },
+            {
+              "type": "array",
+              "items": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+              "minItems": 3,
+              "maxItems": 3
+            }
+          ]
+        },
+        "reflectivity": { "$ref": "#/$defs/normalizedValue" },
+        "roughness": { "$ref": "#/$defs/normalizedValue" },
+        "opacity": { "$ref": "#/$defs/normalizedValue" },
+        "preliminary": { "type": "boolean" }
+      },
+      "additionalProperties": true
+    },
+    "randomization": {
+      "type": "object",
+      "required": ["randomized_per_frame", "time_based_random", "seed_space"],
+      "properties": {
+        "randomized_per_frame": { "const": false },
+        "time_based_random": { "const": false },
+        "seed_space": { "enum": ["UV", "object"] }
+      },
+      "additionalProperties": true
+    },
+    "inventoryEntry": {
+      "type": "object",
+      "required": ["texture_id", "color_space", "used_by", "required_by", "definitions"],
+      "properties": {
+        "texture_id": { "type": "string" },
+        "color_space": { "enum": ["sRGB", "Linear"] },
+        "used_by": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "required_by": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "definitions": { "type": "array", "items": { "$ref": "#/$defs/texture" }, "minItems": 1 }
+      },
+      "additionalProperties": true
+    },
+    "rarity": {
+      "type": "object",
+      "required": [
+        "rarity_id",
+        "display_name",
+        "classification_status",
+        "confidence",
+        "preliminary",
+        "reference_segments",
+        "material_components",
+        "affected_regions",
+        "enabled_layers",
+        "angular_response",
+        "spatial_dependencies",
+        "pattern",
+        "normalized_parameters",
+        "scalar_parameters",
+        "required_textures",
+        "quality_overrides",
+        "implementation_notes",
+        "anti_aliasing_notes",
+        "validation_frames",
+        "uncertainties",
+        "additional_capture_requests",
+        "metallic_text_parameters",
+        "border_metal_parameters",
+        "silver_foil_parameters",
+        "gold_foil_parameters",
+        "randomization"
+      ],
+      "properties": {
+        "rarity_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+        "display_name": { "type": "string", "minLength": 1 },
+        "classification_status": { "type": "string", "enum": ["observed", "inferred", "unknown"] },
+        "confidence": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        "preliminary": { "type": "boolean" },
+        "reference_segments": { "type": "array", "items": { "$ref": "#/$defs/referenceSegment" }, "minItems": 1 },
+        "material_components": { "type": "array", "items": { "$ref": "#/$defs/materialComponent" }, "minItems": 1 },
+        "affected_regions": { "$ref": "#/$defs/affectedRegions" },
+        "enabled_layers": { "$ref": "#/$defs/enabledLayers" },
+        "angular_response": { "$ref": "#/$defs/angularResponse" },
+        "spatial_dependencies": { "type": "array", "items": { "type": "string" } },
+        "pattern": { "$ref": "#/$defs/pattern" },
+        "normalized_parameters": { "$ref": "#/$defs/normalizedParameters" },
+        "scalar_parameters": { "$ref": "#/$defs/scalarParameters" },
+        "required_textures": { "type": "array", "items": { "$ref": "#/$defs/texture" }, "minItems": 1 },
+        "quality_overrides": { "$ref": "#/$defs/qualityOverrides" },
+        "implementation_notes": { "type": "array", "items": { "type": "string" } },
+        "anti_aliasing_notes": { "type": "array", "items": { "type": "string" } },
+        "validation_frames": { "type": "array", "items": { "type": "object" } },
+        "uncertainties": { "type": "array", "items": { "type": "string" } },
+        "additional_capture_requests": { "type": "array", "items": { "type": "string" } },
+        "metallic_text_parameters": { "$ref": "#/$defs/metalBlock" },
+        "border_metal_parameters": { "$ref": "#/$defs/metalBlock" },
+        "silver_foil_parameters": { "$ref": "#/$defs/metalBlock" },
+        "gold_foil_parameters": { "$ref": "#/$defs/metalBlock" },
+        "randomization": { "$ref": "#/$defs/randomization" }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

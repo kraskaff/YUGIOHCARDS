@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yu-Gi-Oh! 3D Card Vault</title>
+  <link rel="stylesheet" href="./src/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="app">
+    <header class="app-header">
+      <div class="logo">
+        <span class="highlight">YUGIOH!</span> 3D CARD VAULT
+        <span class="badge" id="era-badge">ALL ERAS</span>
+      </div>
+      <div class="controls">
+        <div class="search-box">
+          <input type="text" id="search-input" placeholder="Search cards (e.g. Blue-Eyes)..." />
+        </div>
+        <select id="type-filter">
+          <option value="all">All Types</option>
+          <option value="favorites">★ Favorites Only</option>
+          <option value="monster">Monsters</option>
+          <option value="spell">Spell Cards</option>
+          <option value="trap">Trap Cards</option>
+        </select>
+        <select id="attribute-filter">
+          <option value="all">All Attributes</option>
+          <option value="DARK">DARK</option>
+          <option value="LIGHT">LIGHT</option>
+          <option value="FIRE">FIRE</option>
+          <option value="WATER">WATER</option>
+          <option value="EARTH">EARTH</option>
+          <option value="WIND">WIND</option>
+          <option value="DIVINE">DIVINE</option>
+        </select>
+        <div class="year-range">
+          <label for="year-from">Years</label>
+          <select id="year-from" aria-label="Earliest release year">
+            <option value="all">From: any</option>
+          </select>
+          <span class="year-range-dash">–</span>
+          <select id="year-to" aria-label="Latest release year">
+            <option value="all">To: any</option>
+          </select>
+          <button type="button" id="year-reset" class="year-reset" title="Clear year filter">Reset</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <div class="catalog-header">
+        <span id="catalog-count" class="catalog-count">Showing 0 cards</span>
+        <button id="btn-tier-battle" class="btn-tier-battle" title="Add 20 cards to favorites to launch Tier List Tournament!">
+          ⚔️ Tier List Battle <span id="fav-counter-badge" class="counter-badge">0 / 20</span>
+        </button>
+      </div>
+      <div class="catalog-grid" id="catalog-grid">
+        <!-- Dynamic card items rendered here -->
+      </div>
+    </main>
+
+    <!-- 3D Card Inspector Modal -->
+    <div id="inspector-modal" class="modal hidden" role="dialog" aria-modal="true">
+      <div class="modal-backdrop" id="modal-close"></div>
+      <div class="modal-content">
+        <button class="close-btn" id="btn-close-modal" aria-label="Close modal">&times;</button>
+        <div class="inspector-layout">
+          <div id="canvas-container" class="canvas-box"></div>
+          <div class="card-details" id="card-details-panel">
+            <div class="card-details-header">
+              <h2 id="inspect-card-name">Card Name</h2>
+              <button id="btn-favorite" class="btn-favorite" aria-label="Toggle Favorite">☆ Add to Favorites</button>
+            </div>
+            <div class="badges" id="inspect-card-badges"></div>
+            <div class="stats-row" id="inspect-card-stats"></div>
+            <p class="desc" id="inspect-card-desc"></p>
+            <div class="rarity-selector">
+              <label for="rarity-override">🎴 Holographic Foil Shader:</label>
+              <select id="rarity-override">
+                <optgroup label="── Base ──">
+                  <option value="0">Common</option>
+                  <option value="1">Rare (Silver Foil Title)</option>
+                </optgroup>
+                <optgroup label="── Smooth Artwork Foil ──">
+                  <option value="2">Super Rare (Art Rainbow Foil)</option>
+                  <option value="3">Ultra Rare (Gold Title + Rainbow Art)</option>
+                </optgroup>
+                <optgroup label="── Prismatic & Secret ──">
+                  <option value="6">Secret Rare (Uncalibrated Legacy Fallback)</option>
+                  <option value="7">Prismatic Secret Rare (Independent H/V/Junction)</option>
+                  <option value="8">Speed Duel Prismatic Secret Rare</option>
+                  <option value="9">Platinum Secret Rare</option>
+                  <option value="21">Quarter Century Secret Rare ✦</option>
+                </optgroup>
+                <optgroup label="── Gold & Metallic ──">
+                  <option value="10">Gold Ultra Rare</option>
+                  <option value="11">Gold Movie Pack</option>
+                  <option value="16">Platinum Rare (Independent Silver Layer)</option>
+                </optgroup>
+                <optgroup label="── Full-Surface Static Patterns ──">
+                  <option value="12">Starfoil Rare (R8 Pattern)</option>
+                  <option value="13">Shatterfoil Rare (RGBA Pattern)</option>
+                  <option value="14">Mosaic Rare (RGBA Pattern)</option>
+                  <option value="15">Duel Terminal (R8 Dot Pattern)</option>
+                </optgroup>
+                <optgroup label="── Embossed ──">
+                  <option value="17">Collector's Rare (Art + Border Emboss)</option>
+                </optgroup>
+              </select>
+            </div>
+
+            <div class="rarity-selector">
+              <label for="env-selector">3D Studio Environment:</label>
+              <select id="env-selector">
+                <option value="cyber">🌌 Cyber Void (Neon Lighting)</option>
+                <option value="studio">💡 Pro Studio (High Contrast)</option>
+                <option value="temple">🏛️ Egyptian Temple (Gold Glow)</option>
+              </select>
+            </div>
+
+            <!-- Foil Customizer Studio (Item 5) -->
+            <details class="foil-studio">
+              <summary class="foil-studio-title">🎛️ Foil Customizer / Shader Studio</summary>
+              <div class="slider-group">
+                <label for="quality-selector">Quality Tier</label>
+                <select id="quality-selector">
+                  <option value="0">Low — cheap / no normal, parallax or sparkle</option>
+                  <option value="1">Medium — standard</option>
+                  <option value="2" selected>High — full authored maps</option>
+                </select>
+              </div>
+              <div class="slider-group">
+                <label for="debug-selector">Debug View</label>
+                <select id="debug-selector">
+                  <option value="0">Final Composite</option>
+                  <option value="1">Mask: Artwork</option>
+                  <option value="2">Mask: Name</option>
+                  <option value="3">Mask: Artwork Border</option>
+                  <option value="4">Mask: Outer Border</option>
+                  <option value="5">Mask: Background</option>
+                  <option value="6">Mask: Text Box</option>
+                  <option value="7">Mask: Full Surface</option>
+                  <option value="8">Mask: Security Hologram</option>
+                  <option value="9">Layer: View Reflection</option>
+                  <option value="10">Layer: Light Reflection</option>
+                  <option value="11">Layer: Fresnel</option>
+                  <option value="12">Layer: Diffraction</option>
+                  <option value="13">Layer: Pattern</option>
+                  <option value="14">Layer: Stable Sparkles</option>
+                  <option value="15">Layer: Emboss Normals</option>
+                  <option value="16">Layer: Metallic Regions</option>
+                  <option value="17">Layer: Watermark</option>
+                </select>
+              </div>
+              <div class="slider-group">
+                <label>Foil Intensity: <span id="val-intensity">1.0</span></label>
+                <input type="range" id="slider-intensity" min="0" max="2.5" step="0.1" value="1.0">
+              </div>
+              <div class="slider-group">
+                <label>Spectrum Phase: <span id="val-phase">0.0</span></label>
+                <input type="range" id="slider-phase" min="0" max="1" step="0.01" value="0.0">
+              </div>
+              <div class="slider-group">
+                <label>Stable Sparkle Density: <span id="val-glitter">0.9</span></label>
+                <input type="range" id="slider-glitter" min="0" max="1" step="0.05" value="0.9">
+              </div>
+              <div class="slider-group">
+                <label>Metallic Reflectivity: <span id="val-metallic">0.85</span></label>
+                <input type="range" id="slider-metallic" min="0" max="1" step="0.05" value="0.85">
+              </div>
+            </details>
+
+            <div class="hint">✨ Drag mouse or tilt to inspect 3D foil reflections &bull; 🔍 Double-click card for Fullscreen</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pairwise Tier List Tournament Modal -->
+    <div id="tier-list-modal" class="modal hidden" role="dialog" aria-modal="true"></div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

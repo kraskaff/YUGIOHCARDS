@@ -1,0 +1,16 @@
+rarity_id,display_name,confidence,preliminary,reference_start,reference_end,active_layers,required_textures,uncertainty_count
+rare,Rare,1.0,false,00:58,01:22,printed_base;dielectric_specular;clear_coat;metallic_text;silver_foil_layer,tex_albedo;tex_mask_name,1
+super_rare,Super Rare,0.95,true,01:23,01:56,printed_base;dielectric_specular;foil_reflection;clear_coat;diffraction,tex_mask_art;tex_spectrum_lut,2
+ultra_rare,Ultra Rare,0.95,true,01:57,02:47,printed_base;dielectric_specular;foil_reflection;clear_coat;diffraction;metallic_text;gold_foil_layer,tex_mask_art;tex_mask_name;tex_spectrum_lut,2
+prismatic_secret_rare,Prismatic Secret Rare,0.95,true,04:46,05:36,printed_base;dielectric_specular;foil_reflection;clear_coat;diffraction;directional_pattern;metallic_text,tex_mask_art;tex_mask_name;tex_spectrum_lut,1
+speed_duel_prismatic_secret_rare,Speed Duel Prismatic Secret Rare,0.95,true,05:37,05:52,printed_base;dielectric_specular;foil_reflection;clear_coat;diffraction;directional_pattern;metallic_text,tex_albedo;tex_mask_art_name;tex_mask_watermark;tex_spectrum_lut,1
+platinum_secret_rare,Platinum Secret Rare,0.9,true,05:53,06:32,printed_base;dielectric_specular;foil_reflection;clear_coat;diffraction;directional_pattern;metallic_text;silver_foil_layer,tex_albedo;tex_mask_art;tex_mask_borders;tex_spectrum_lut,1
+gold_ultra_rare,Gold Ultra Rare,0.95,true,06:33,07:36,printed_base;dielectric_specular;foil_reflection;clear_coat;diffraction;metallic_text;gold_foil_layer,tex_albedo;tex_mask_art;tex_mask_gold_elements;tex_spectrum_lut,2
+gold_movie_pack,Gold Movie Pack,0.9,true,07:37,08:43,printed_base;dielectric_specular;foil_reflection;clear_coat;diffraction;directional_pattern;metallic_text;gold_foil_layer,tex_albedo;tex_mask_art;tex_mask_gold_elements;tex_spectrum_lut,1
+starfoil_rare,Starfoil Rare,0.9,true,08:44,08:45,printed_base;dielectric_specular;foil_reflection;clear_coat;diffraction;full_surface_pattern,tex_albedo;tex_pattern_starfoil;tex_spectrum_lut,1
+shatterfoil_rare,Shatterfoil Rare,0.9,true,08:46,08:47,printed_base;dielectric_specular;foil_reflection;clear_coat;diffraction;full_surface_pattern,tex_albedo;tex_pattern_shatterfoil;tex_spectrum_lut,1
+mosaic_rare,Mosaic Rare,0.9,true,08:48,09:06,printed_base;dielectric_specular;foil_reflection;clear_coat;diffraction;full_surface_pattern,tex_albedo;tex_pattern_mosaic;tex_spectrum_lut,1
+duel_terminal,Duel Terminal,0.9,true,09:07,09:20,printed_base;dielectric_specular;foil_reflection;clear_coat;diffraction;full_surface_pattern,tex_albedo;tex_pattern_duel_terminal;tex_spectrum_lut,1
+platinum_rare,Platinum Rare,0.95,true,09:21,10:18,printed_base;dielectric_specular;foil_reflection;clear_coat;silver_foil_layer,tex_albedo;tex_mask_platinum_exclusion,1
+collectors_rare,Collector's Rare,0.9,true,10:19,11:17,printed_base;dielectric_specular;foil_reflection;clear_coat;diffraction;emboss;normal_mapping;micro_normal;metallic_text,tex_albedo;tex_mask_art;tex_mask_borders;tex_normal_emboss;tex_spectrum_lut,2
+quarter_century_secret_rare,Quarter Century Secret Rare,0.95,true,12:40,14:17,printed_base;dielectric_specular;foil_reflection;clear_coat;diffraction;directional_pattern;sparkles;metallic_text,tex_albedo;tex_mask_qc_watermark;tex_spectrum_lut,1

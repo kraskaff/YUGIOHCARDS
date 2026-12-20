@@ -1,0 +1,26 @@
+{
+  "name": "yugioh-3d-viewer",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:spec": "python -m unittest discover -s tests/python -p \"test_*.py\" -v",
+    "validate:spec": "python make_spec.py && python validate_spec.py",
+    "verify": "npm run validate:spec && npm run test:spec && npm test && npm run build",
+    "electron:start": "electron ."
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "jsdom": "^25.0.0",
+    "vite": "^5.4.0",
+    "vitest": "^2.0.0"
+  }
+}

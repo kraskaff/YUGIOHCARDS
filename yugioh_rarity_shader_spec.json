@@ -1,0 +1,5680 @@
+{
+  "analysis_scope": {
+    "covered_rarities": [
+      "rare",
+      "super_rare",
+      "ultra_rare",
+      "prismatic_secret_rare",
+      "speed_duel_prismatic_secret_rare",
+      "platinum_secret_rare",
+      "gold_ultra_rare",
+      "gold_movie_pack",
+      "starfoil_rare",
+      "shatterfoil_rare",
+      "mosaic_rare",
+      "duel_terminal",
+      "platinum_rare",
+      "collectors_rare",
+      "quarter_century_secret_rare"
+    ],
+    "total_rarities_count": 15,
+    "input_files": [
+      "docs/data.txt"
+    ],
+    "source_json_document_count": 4,
+    "root_source_status": "reconstructed_missing_in_sources",
+    "scope_description": "Normalized physical-card visual observations for a modular Yu-Gi-Oh! card foil shader.",
+    "target_engine": "WebGL 2 / Three.js"
+  },
+  "timeline": [
+    {
+      "rarity_id": "rare",
+      "display_name": "Rare",
+      "file": "video",
+      "start": "00:58",
+      "end": "01:22",
+      "best_frames": [
+        "01:03"
+      ],
+      "observation": "Silver metallic reflection strictly isolated to the card name text.",
+      "camera_motion": "static",
+      "card_motion": "rotation_and_tilt",
+      "light_motion": "static",
+      "evidence_strength": 0.9
+    },
+    {
+      "rarity_id": "super_rare",
+      "display_name": "Super Rare",
+      "file": "video",
+      "start": "01:23",
+      "end": "01:56",
+      "best_frames": [
+        "01:27"
+      ],
+      "observation": "Holographic rainbow reflection restricted entirely to the artwork box. No foil on name or borders.",
+      "camera_motion": "static",
+      "card_motion": "tilt_horizontal_vertical",
+      "light_motion": "static",
+      "evidence_strength": 0.85
+    },
+    {
+      "rarity_id": "ultra_rare",
+      "display_name": "Ultra Rare",
+      "file": "video",
+      "start": "01:57",
+      "end": "02:47",
+      "best_frames": [
+        "02:04"
+      ],
+      "observation": "Holographic artwork identical to Super Rare, combined with gold metallic lettering for the name.",
+      "camera_motion": "static",
+      "card_motion": "tilt_horizontal_vertical",
+      "light_motion": "static",
+      "evidence_strength": 0.9
+    },
+    {
+      "rarity_id": "prismatic_secret_rare",
+      "display_name": "Prismatic Secret Rare",
+      "file": "video",
+      "start": "04:46",
+      "end": "05:36",
+      "best_frames": [
+        "04:51"
+      ],
+      "observation": "Orthogonal grid pattern of foil lines on the artwork and name, creating a dot-matrix or crosshatch diffraction effect.",
+      "camera_motion": "static",
+      "card_motion": "tilt_horizontal_vertical",
+      "light_motion": "static",
+      "evidence_strength": 0.9
+    },
+    {
+      "rarity_id": "speed_duel_prismatic_secret_rare",
+      "display_name": "Speed Duel Prismatic Secret Rare",
+      "file": "video",
+      "start": "05:37",
+      "end": "05:52",
+      "best_frames": [
+        "05:40"
+      ],
+      "observation": "Orthogonal grid foil pattern on artwork and name, with a distinct Speed Duel watermark visible in the text box.",
+      "camera_motion": "static",
+      "card_motion": "tilt_horizontal_vertical",
+      "light_motion": "static",
+      "evidence_strength": 0.9
+    },
+    {
+      "rarity_id": "platinum_secret_rare",
+      "display_name": "Platinum Secret Rare",
+      "file": "video",
+      "start": "05:53",
+      "end": "06:32",
+      "best_frames": [
+        "05:56"
+      ],
+      "observation": "Diagonal secret rare foil on artwork, combined with full silver metallic borders.",
+      "camera_motion": "static",
+      "card_motion": "tilt_horizontal_vertical",
+      "light_motion": "static",
+      "evidence_strength": 0.85
+    },
+    {
+      "rarity_id": "gold_ultra_rare",
+      "display_name": "Gold Ultra Rare",
+      "file": "video",
+      "start": "06:33",
+      "end": "07:36",
+      "best_frames": [
+        "06:38"
+      ],
+      "observation": "Gold metallic borders, level stars, and attribute. Holographic smooth rainbow on artwork.",
+      "camera_motion": "static",
+      "card_motion": "tilt_horizontal_vertical",
+      "light_motion": "static",
+      "evidence_strength": 0.9
+    },
+    {
+      "rarity_id": "gold_movie_pack",
+      "display_name": "Gold Movie Pack",
+      "file": "video",
+      "start": "07:37",
+      "end": "08:43",
+      "best_frames": [
+        "07:42"
+      ],
+      "observation": "Gold borders combined with Secret Rare diagonal foil pattern on the artwork.",
+      "camera_motion": "static",
+      "card_motion": "tilt_horizontal_vertical",
+      "light_motion": "static",
+      "evidence_strength": 0.85
+    },
+    {
+      "rarity_id": "starfoil_rare",
+      "display_name": "Starfoil Rare",
+      "file": "video",
+      "start": "08:44",
+      "end": "08:45",
+      "best_frames": [
+        "08:45"
+      ],
+      "observation": "Full surface covered in a repeating star pattern. The stars themselves do not move, but their internal brightness and rainbow color shift as the card moves.",
+      "camera_motion": "static",
+      "card_motion": "tilt_horizontal_vertical",
+      "light_motion": "static",
+      "evidence_strength": 0.6
+    },
+    {
+      "rarity_id": "shatterfoil_rare",
+      "display_name": "Shatterfoil Rare",
+      "file": "video",
+      "start": "08:46",
+      "end": "08:47",
+      "best_frames": [
+        "08:46"
+      ],
+      "observation": "Full surface covered in a shattered glass polygon pattern. The shards are static, but the reflection inside them changes.",
+      "camera_motion": "static",
+      "card_motion": "tilt_horizontal_vertical",
+      "light_motion": "static",
+      "evidence_strength": 0.6
+    },
+    {
+      "rarity_id": "mosaic_rare",
+      "display_name": "Mosaic Rare",
+      "file": "video",
+      "start": "08:48",
+      "end": "09:06",
+      "best_frames": [
+        "08:52"
+      ],
+      "observation": "Full surface covered in a square blocky pattern. The squares are static, but the reflection inside them changes.",
+      "camera_motion": "static",
+      "card_motion": "tilt_horizontal_vertical",
+      "light_motion": "static",
+      "evidence_strength": 0.7
+    },
+    {
+      "rarity_id": "duel_terminal",
+      "display_name": "Duel Terminal",
+      "file": "video",
+      "start": "09:07",
+      "end": "09:20",
+      "best_frames": [
+        "09:16"
+      ],
+      "observation": "Full surface covered in a uniform dot matrix pattern. The dots are static, but the reflection inside them changes.",
+      "camera_motion": "static",
+      "card_motion": "tilt_horizontal_vertical",
+      "light_motion": "static",
+      "evidence_strength": 0.7
+    },
+    {
+      "rarity_id": "platinum_rare",
+      "display_name": "Platinum Rare",
+      "file": "video",
+      "start": "09:21",
+      "end": "10:18",
+      "best_frames": [
+        "09:33"
+      ],
+      "observation": "Entire card surface appears highly metallic and silver. The printed artwork and text are visible but heavily tinted by the underlying silver foil.",
+      "camera_motion": "static",
+      "card_motion": "tilt_horizontal_vertical",
+      "light_motion": "static",
+      "evidence_strength": 0.9
+    },
+    {
+      "rarity_id": "collectors_rare",
+      "display_name": "Collector's Rare",
+      "file": "video",
+      "start": "10:19",
+      "end": "11:17",
+      "best_frames": [
+        "10:26"
+      ],
+      "observation": "Textured, embossed borders and specific artwork elements. Rainbow diffraction present on the foil areas.",
+      "camera_motion": "static",
+      "card_motion": "tilt_horizontal_vertical",
+      "light_motion": "static",
+      "evidence_strength": 0.85
+    },
+    {
+      "rarity_id": "quarter_century_secret_rare",
+      "display_name": "Quarter Century Secret Rare",
+      "file": "video",
+      "start": "12:40",
+      "end": "14:17",
+      "best_frames": [
+        "13:04"
+      ],
+      "observation": "Full surface orthogonal grid, dense sparkles, and a specific 25th Anniversary watermark in the text box.",
+      "camera_motion": "static",
+      "card_motion": "tilt_horizontal_vertical",
+      "light_motion": "static",
+      "evidence_strength": 0.95
+    }
+  ],
+  "shared_shader_architecture": {
+    "architecture_status": "reconstructed_from_user_requirements",
+    "one_modular_shader": true,
+    "coordinate_spaces": {
+      "pattern": "UV_or_tangent_space",
+      "sparkle_seed": "UV_or_object_space",
+      "screen_space_random": false
+    },
+    "color_spaces": {
+      "base_color_textures": "sRGB",
+      "technical_textures": "Linear",
+      "working_space": "Linear"
+    },
+    "layer_order": [
+      "printed_base",
+      "dielectric_specular",
+      "silver_foil_layer",
+      "gold_foil_layer",
+      "foil_reflection",
+      "full_surface_pattern",
+      "directional_pattern",
+      "diffraction",
+      "sparkles",
+      "emboss",
+      "parallax",
+      "clear_coat",
+      "security_hologram"
+    ],
+    "common_layers": {
+      "security_hologram": {
+        "separate_from_rarity_presets": true,
+        "affected_regions": {
+          "security_hologram": 1.0
+        },
+        "texture_mask": "tex_mask_security_hologram",
+        "preliminary": true
+      }
+    },
+    "randomization": {
+      "randomized_per_frame": false,
+      "time_based_random": false
+    },
+    "quality_tiers": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "debug_views": [
+      "final_composite",
+      "mask_artwork",
+      "mask_name",
+      "mask_border",
+      "mask_background",
+      "mask_full_surface",
+      "layer_view_reflection",
+      "layer_light_reflection",
+      "layer_fresnel",
+      "layer_diffraction",
+      "layer_pattern",
+      "layer_sparkles",
+      "layer_emboss",
+      "layer_metallic_regions"
+    ]
+  },
+  "rarities": [
+    {
+      "rarity_id": "rare",
+      "display_name": "Rare",
+      "classification_status": "observed",
+      "confidence": 1.0,
+      "preliminary": false,
+      "reference_segments": [
+        {
+          "file": "video",
+          "start": "00:58",
+          "end": "01:22",
+          "best_frames": [
+            "01:03"
+          ],
+          "observation": "Silver metallic reflection strictly isolated to the card name text.",
+          "camera_motion": "static",
+          "card_motion": "rotation_and_tilt",
+          "light_motion": "static",
+          "evidence_strength": 0.9
+        }
+      ],
+      "material_components": [
+        {
+          "component": "printed_base_layer",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Standard CMYK print for the majority of the card."
+        },
+        {
+          "component": "dielectric_paper_cardboard_response",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Broad, low-intensity specular highlight across the non-foil areas."
+        },
+        {
+          "component": "metallic_text",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "High-reflectivity silver foil applied to the name."
+        }
+      ],
+      "affected_regions": {
+        "artwork": 0.0,
+        "name": 1.0,
+        "artwork_border": 0.0,
+        "outer_border": 0.0,
+        "background": 0.0,
+        "stars": 0.0,
+        "attribute": 0.0,
+        "type_line": 0.0,
+        "text_box": 0.0,
+        "atk_def": 0.0,
+        "security_hologram": 0.0,
+        "full_surface": 0.0
+      },
+      "enabled_layers": {
+        "printed_base": true,
+        "dielectric_specular": true,
+        "foil_reflection": false,
+        "clear_coat": true,
+        "diffraction": false,
+        "directional_pattern": false,
+        "sparkles": false,
+        "emboss": false,
+        "normal_mapping": false,
+        "micro_normal": false,
+        "parallax": false,
+        "layered_artwork": false,
+        "metallic_text": true,
+        "full_surface_pattern": false,
+        "silver_foil_layer": true,
+        "gold_foil_layer": false,
+        "security_hologram": false
+      },
+      "angular_response": {
+        "primary_dependencies": [
+          "dot(N, H)"
+        ],
+        "secondary_dependencies": [],
+        "view_dependent": true,
+        "light_dependent": true,
+        "half_vector_dependent": true,
+        "tangent_dependent": false,
+        "bitangent_dependent": false,
+        "response_description": "Standard isotropic Blinn-Phong or GGX specular response. The name area has a much higher metallic value and lower roughness compared to the base card."
+      },
+      "pattern": {
+        "type": "none",
+        "fixed_in_uv": true,
+        "randomized_per_frame": false,
+        "orientation_degrees": null,
+        "secondary_orientation_degrees": null,
+        "uv_scale": [
+          1.0,
+          1.0
+        ],
+        "frequency": null,
+        "density": null,
+        "element_shape": null,
+        "deterministic_seed_required": false,
+        "notes": "No procedural pattern required."
+      },
+      "normalized_parameters": {
+        "foil_reflectivity": 0.0,
+        "foil_opacity": 0.0,
+        "foil_roughness": 0.0,
+        "dielectric_specular": 0.5,
+        "clearcoat_intensity": 0.3,
+        "clearcoat_roughness": 0.4,
+        "rainbow_intensity": 0.0,
+        "rainbow_saturation": 0.0,
+        "base_art_visibility": 1.0,
+        "base_art_darkening": 0.0,
+        "base_art_desaturation": 0.0,
+        "frontal_whitening": 0.0,
+        "grazing_spectrum_strength": 0.0,
+        "sparkle_density": 0.0,
+        "sparkle_sharpness": 0.0,
+        "emboss_mask_strength": 0.0,
+        "normal_strength": 0.0,
+        "micro_normal_strength": 0.0,
+        "view_dependency": 0.5,
+        "light_dependency": 1.0,
+        "fresnel_intensity": 0.2,
+        "anisotropy": 0.0,
+        "pattern_contrast": 0.0,
+        "pattern_opacity": 0.0
+      },
+      "scalar_parameters": {
+        "diffraction_frequency": null,
+        "pattern_frequency": null,
+        "uv_scale_x": null,
+        "uv_scale_y": null,
+        "line_density": null,
+        "sparkle_size_uv": null,
+        "sparkle_cell_count": null,
+        "parallax_scale_uv": null,
+        "layer_depth": null,
+        "height_scale": null,
+        "normal_tile_scale": null,
+        "micro_normal_tile_scale": null,
+        "anti_aliasing_width": null,
+        "pattern_rotation_degrees": null,
+        "groove_rotation_degrees": null,
+        "spectrum_phase_offset": null,
+        "randomized_per_frame": false
+      },
+      "required_textures": [
+        {
+          "texture_id": "tex_albedo",
+          "purpose": "Base printed artwork and text",
+          "required": true,
+          "format_recommendation": "BC1/DXT1",
+          "color_space": "sRGB",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_mask_name",
+          "purpose": "Isolates the card name for metallic rendering",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Bilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        }
+      ],
+      "quality_overrides": {
+        "low": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        },
+        "medium": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        },
+        "high": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        }
+      },
+      "implementation_notes": [
+        "The simplest rarity to implement. Requires only a mask for the name to boost metallic and lower roughness.",
+        "Ensure the base card still receives a subtle dielectric specular highlight to simulate the physical cardstock."
+      ],
+      "anti_aliasing_notes": [
+        "Standard hardware MSAA or TAA is sufficient. No high-frequency procedural patterns to cause moire."
+      ],
+      "validation_frames": [
+        {
+          "timestamp": "01:03",
+          "state": "Light reflecting directly off the name",
+          "expected_shader_result": "Name text appears bright silver/white, rest of the card has a soft, diffuse-like specular response.",
+          "calibration_parameters": [
+            "dielectric_specular"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether the silver foil has any microscopic directional brushing. Assuming perfectly smooth isotropic for now based on video."
+      ],
+      "additional_capture_requests": [
+        "Macro shot of the silver lettering to check for micro-scratches or brushing."
+      ],
+      "spatial_dependencies": [],
+      "randomization": {
+        "randomized_per_frame": false,
+        "time_based_random": false,
+        "seed_space": "UV"
+      },
+      "metallic_text_parameters": {
+        "applicable": true,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": 0.0,
+        "roughness": 0.0,
+        "opacity": 0.0,
+        "preliminary": true
+      },
+      "border_metal_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "silver_foil_parameters": {
+        "applicable": true,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": 0.0,
+        "roughness": 0.0,
+        "opacity": 0.0,
+        "preliminary": true
+      },
+      "gold_foil_parameters": {
+        "applicable": false,
+        "color_family": "gold",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      }
+    },
+    {
+      "rarity_id": "super_rare",
+      "display_name": "Super Rare",
+      "classification_status": "observed",
+      "confidence": 0.95,
+      "preliminary": true,
+      "reference_segments": [
+        {
+          "file": "video",
+          "start": "01:23",
+          "end": "01:56",
+          "best_frames": [
+            "01:27"
+          ],
+          "observation": "Holographic rainbow reflection restricted entirely to the artwork box. No foil on name or borders.",
+          "camera_motion": "static",
+          "card_motion": "tilt_horizontal_vertical",
+          "light_motion": "static",
+          "evidence_strength": 0.85
+        }
+      ],
+      "material_components": [
+        {
+          "component": "printed_base_layer",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Visible under the foil and on non-foil areas."
+        },
+        {
+          "component": "holographic_foil",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Smooth rainbow gradient, no distinct lines or patterns."
+        },
+        {
+          "component": "iridescence",
+          "status": "inferred",
+          "confidence": 0.9,
+          "notes": "Color shifts smoothly based on viewing angle."
+        }
+      ],
+      "affected_regions": {
+        "artwork": 1.0,
+        "name": 0.0,
+        "artwork_border": 0.0,
+        "outer_border": 0.0,
+        "background": 0.0,
+        "stars": 0.0,
+        "attribute": 0.0,
+        "type_line": 0.0,
+        "text_box": 0.0,
+        "atk_def": 0.0,
+        "security_hologram": 0.0,
+        "full_surface": 0.0
+      },
+      "enabled_layers": {
+        "printed_base": true,
+        "dielectric_specular": true,
+        "foil_reflection": true,
+        "clear_coat": true,
+        "diffraction": true,
+        "directional_pattern": false,
+        "sparkles": false,
+        "emboss": false,
+        "normal_mapping": false,
+        "micro_normal": false,
+        "parallax": false,
+        "layered_artwork": false,
+        "metallic_text": false,
+        "full_surface_pattern": false,
+        "silver_foil_layer": false,
+        "gold_foil_layer": false,
+        "security_hologram": false
+      },
+      "angular_response": {
+        "primary_dependencies": [
+          "dot(N, H)"
+        ],
+        "secondary_dependencies": [
+          "dot(N, V)"
+        ],
+        "view_dependent": true,
+        "light_dependent": true,
+        "half_vector_dependent": true,
+        "tangent_dependent": false,
+        "bitangent_dependent": false,
+        "response_description": "Isotropic smooth-foil baseline using view, light, normal, and half-vector terms; source tangent-direction wording is retained separately as unconfirmed."
+      },
+      "pattern": {
+        "type": "none",
+        "fixed_in_uv": true,
+        "randomized_per_frame": false,
+        "orientation_degrees": null,
+        "secondary_orientation_degrees": null,
+        "uv_scale": [
+          1.0,
+          1.0
+        ],
+        "frequency": null,
+        "density": null,
+        "element_shape": null,
+        "deterministic_seed_required": false,
+        "notes": "The foil is smooth, lacking the distinct geometric cuts of Secret Rare."
+      },
+      "normalized_parameters": {
+        "foil_reflectivity": 0.7,
+        "foil_opacity": 0.8,
+        "foil_roughness": 0.2,
+        "dielectric_specular": 0.5,
+        "clearcoat_intensity": 0.4,
+        "clearcoat_roughness": 0.3,
+        "rainbow_intensity": 0.8,
+        "rainbow_saturation": 0.85,
+        "base_art_visibility": 0.8,
+        "base_art_darkening": 0.0,
+        "base_art_desaturation": 0.0,
+        "frontal_whitening": 0.0,
+        "grazing_spectrum_strength": 0.0,
+        "sparkle_density": 0.0,
+        "sparkle_sharpness": 0.0,
+        "emboss_mask_strength": 0.0,
+        "normal_strength": 0.0,
+        "micro_normal_strength": 0.0,
+        "view_dependency": 0.8,
+        "light_dependency": 1.0,
+        "fresnel_intensity": 0.5,
+        "anisotropy": 0.0,
+        "pattern_contrast": 0.0,
+        "pattern_opacity": 0.0
+      },
+      "scalar_parameters": {
+        "diffraction_frequency": 3.0,
+        "pattern_frequency": null,
+        "uv_scale_x": 1.0,
+        "uv_scale_y": 1.0,
+        "line_density": null,
+        "sparkle_size_uv": null,
+        "sparkle_cell_count": null,
+        "parallax_scale_uv": null,
+        "layer_depth": null,
+        "height_scale": null,
+        "normal_tile_scale": null,
+        "micro_normal_tile_scale": null,
+        "anti_aliasing_width": null,
+        "pattern_rotation_degrees": null,
+        "groove_rotation_degrees": 0.0,
+        "spectrum_phase_offset": 0.0,
+        "randomized_per_frame": false
+      },
+      "required_textures": [
+        {
+          "texture_id": "tex_mask_art",
+          "purpose": "Isolates the artwork box for the foil effect",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Bilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_spectrum_lut",
+          "purpose": "Maps angular data to rainbow colors",
+          "required": true,
+          "format_recommendation": "BC1/RGB8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Bilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        }
+      ],
+      "quality_overrides": {
+        "low": {
+          "enabled_layer_overrides": {
+            "diffraction": false
+          },
+          "parameter_overrides": {
+            "foil_reflectivity": 0.5
+          }
+        },
+        "medium": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        },
+        "high": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        }
+      },
+      "implementation_notes": [
+        "The rainbow effect should not completely obscure the artwork. Use an additive or screen blend mode for the diffraction color over the base albedo.",
+        "The frequency of the rainbow is much lower (wider bands of color) compared to Secret Rare."
+      ],
+      "anti_aliasing_notes": [
+        "Because the gradient is smooth and low-frequency, standard anti-aliasing is sufficient. No special fwidth logic needed here."
+      ],
+      "validation_frames": [
+        {
+          "timestamp": "01:27",
+          "state": "Card tilted to catch light source",
+          "expected_shader_result": "Smooth, wide bands of rainbow colors visible only within the artwork frame.",
+          "calibration_parameters": [
+            "rainbow_intensity",
+            "diffraction_frequency"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "The exact physical mechanism of the foil. It is assumed to be a fine, non-directional diffraction grating, hence the low anisotropy value.",
+        "Source tangent-direction terms are retained as unconfirmed provenance and disabled in the isotropic baseline."
+      ],
+      "additional_capture_requests": [
+        "Rotation of the card around its normal vector (spinning like a steering wheel) to confirm if the rainbow shifts directionally."
+      ],
+      "spatial_dependencies": [],
+      "randomization": {
+        "randomized_per_frame": false,
+        "time_based_random": false,
+        "seed_space": "UV"
+      },
+      "source_directional_dependencies_unconfirmed": [
+        "dot(V, T)"
+      ],
+      "source_directional_response_description_unconfirmed": "Broad specular highlight modulated by a 1D spectrum LUT. The UV coordinate for the LUT is driven by dot(V, T) or dot(H, T) to create the shifting rainbow.",
+      "optional_directional_phase": {
+        "enabled": false,
+        "phase_offset": null,
+        "preliminary": true
+      },
+      "metallic_text_parameters": {
+        "applicable": false,
+        "color_family": null,
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "border_metal_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "silver_foil_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "gold_foil_parameters": {
+        "applicable": false,
+        "color_family": "gold",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      }
+    },
+    {
+      "rarity_id": "ultra_rare",
+      "display_name": "Ultra Rare",
+      "classification_status": "observed",
+      "confidence": 0.95,
+      "preliminary": true,
+      "reference_segments": [
+        {
+          "file": "video",
+          "start": "01:57",
+          "end": "02:47",
+          "best_frames": [
+            "02:04"
+          ],
+          "observation": "Holographic artwork identical to Super Rare, combined with gold metallic lettering for the name.",
+          "camera_motion": "static",
+          "card_motion": "tilt_horizontal_vertical",
+          "light_motion": "static",
+          "evidence_strength": 0.9
+        }
+      ],
+      "material_components": [
+        {
+          "component": "printed_base_layer",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Standard print."
+        },
+        {
+          "component": "holographic_foil",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Smooth rainbow gradient on artwork."
+        },
+        {
+          "component": "metallic_text",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Gold foil on the name."
+        }
+      ],
+      "affected_regions": {
+        "artwork": 1.0,
+        "name": 1.0,
+        "artwork_border": 0.0,
+        "outer_border": 0.0,
+        "background": 0.0,
+        "stars": 0.0,
+        "attribute": 0.0,
+        "type_line": 0.0,
+        "text_box": 0.0,
+        "atk_def": 0.0,
+        "security_hologram": 0.0,
+        "full_surface": 0.0
+      },
+      "enabled_layers": {
+        "printed_base": true,
+        "dielectric_specular": true,
+        "foil_reflection": true,
+        "clear_coat": true,
+        "diffraction": true,
+        "directional_pattern": false,
+        "sparkles": false,
+        "emboss": false,
+        "normal_mapping": false,
+        "micro_normal": false,
+        "parallax": false,
+        "layered_artwork": false,
+        "metallic_text": true,
+        "full_surface_pattern": false,
+        "silver_foil_layer": false,
+        "gold_foil_layer": true,
+        "security_hologram": false
+      },
+      "angular_response": {
+        "primary_dependencies": [
+          "dot(N, H)"
+        ],
+        "secondary_dependencies": [
+          "dot(N, V)"
+        ],
+        "view_dependent": true,
+        "light_dependent": true,
+        "half_vector_dependent": true,
+        "tangent_dependent": false,
+        "bitangent_dependent": false,
+        "response_description": "Combines the angular response of Super Rare (for the art) and Rare (for the name, but tinted gold)."
+      },
+      "pattern": {
+        "type": "none",
+        "fixed_in_uv": true,
+        "randomized_per_frame": false,
+        "orientation_degrees": null,
+        "secondary_orientation_degrees": null,
+        "uv_scale": [
+          1.0,
+          1.0
+        ],
+        "frequency": null,
+        "density": null,
+        "element_shape": null,
+        "deterministic_seed_required": false,
+        "notes": "No procedural pattern."
+      },
+      "normalized_parameters": {
+        "foil_reflectivity": 0.75,
+        "foil_opacity": 0.85,
+        "foil_roughness": 0.2,
+        "dielectric_specular": 0.5,
+        "clearcoat_intensity": 0.4,
+        "clearcoat_roughness": 0.3,
+        "rainbow_intensity": 0.85,
+        "rainbow_saturation": 0.85,
+        "base_art_visibility": 0.8,
+        "base_art_darkening": 0.0,
+        "base_art_desaturation": 0.0,
+        "frontal_whitening": 0.0,
+        "grazing_spectrum_strength": 0.0,
+        "sparkle_density": 0.0,
+        "sparkle_sharpness": 0.0,
+        "emboss_mask_strength": 0.0,
+        "normal_strength": 0.0,
+        "micro_normal_strength": 0.0,
+        "view_dependency": 0.8,
+        "light_dependency": 1.0,
+        "fresnel_intensity": 0.5,
+        "anisotropy": 0.0,
+        "pattern_contrast": 0.0,
+        "pattern_opacity": 0.0
+      },
+      "scalar_parameters": {
+        "diffraction_frequency": 3.0,
+        "pattern_frequency": null,
+        "uv_scale_x": 1.0,
+        "uv_scale_y": 1.0,
+        "line_density": null,
+        "sparkle_size_uv": null,
+        "sparkle_cell_count": null,
+        "parallax_scale_uv": null,
+        "layer_depth": null,
+        "height_scale": null,
+        "normal_tile_scale": null,
+        "micro_normal_tile_scale": null,
+        "anti_aliasing_width": null,
+        "pattern_rotation_degrees": null,
+        "groove_rotation_degrees": 0.0,
+        "spectrum_phase_offset": 0.0,
+        "randomized_per_frame": false
+      },
+      "required_textures": [
+        {
+          "texture_id": "tex_mask_art",
+          "purpose": "Isolates artwork for holo effect",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Bilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_mask_name",
+          "purpose": "Isolates name for gold metallic effect",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Bilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_spectrum_lut",
+          "purpose": "Rainbow color mapping",
+          "required": true,
+          "format_recommendation": "BC1/RGB8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Bilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        }
+      ],
+      "quality_overrides": {
+        "low": {
+          "enabled_layer_overrides": {
+            "diffraction": false
+          },
+          "parameter_overrides": {}
+        },
+        "medium": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        },
+        "high": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        }
+      },
+      "implementation_notes": [
+        "The shader must support tinting the metallic text layer. A uniform color parameter (e.g., float3(1.0, 0.84, 0.0) for gold) should be multiplied with the name mask."
+      ],
+      "anti_aliasing_notes": [
+        "Standard MSAA/TAA."
+      ],
+      "validation_frames": [
+        {
+          "timestamp": "02:04",
+          "state": "Tilted",
+          "expected_shader_result": "Name is bright gold, artwork has a smooth rainbow gradient.",
+          "calibration_parameters": [
+            "foil_reflectivity"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Exact RGB value of the gold foil. It can vary slightly between print runs.",
+        "Source tangent-direction terms are retained as unconfirmed provenance and disabled in the isotropic baseline."
+      ],
+      "additional_capture_requests": [],
+      "spatial_dependencies": [],
+      "randomization": {
+        "randomized_per_frame": false,
+        "time_based_random": false,
+        "seed_space": "UV"
+      },
+      "source_directional_dependencies_unconfirmed": [
+        "dot(V, T)"
+      ],
+      "optional_directional_phase": {
+        "enabled": false,
+        "phase_offset": null,
+        "preliminary": true
+      },
+      "metallic_text_parameters": {
+        "applicable": true,
+        "color_family": "gold",
+        "color_linear": null,
+        "reflectivity": 0.75,
+        "roughness": 0.2,
+        "opacity": 0.85,
+        "preliminary": true
+      },
+      "border_metal_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "silver_foil_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "gold_foil_parameters": {
+        "applicable": true,
+        "color_family": "gold",
+        "color_linear": null,
+        "reflectivity": 0.75,
+        "roughness": 0.2,
+        "opacity": 0.85,
+        "preliminary": true
+      }
+    },
+    {
+      "rarity_id": "prismatic_secret_rare",
+      "display_name": "Prismatic Secret Rare",
+      "classification_status": "observed",
+      "confidence": 0.95,
+      "preliminary": true,
+      "reference_segments": [
+        {
+          "file": "video",
+          "start": "04:46",
+          "end": "05:36",
+          "best_frames": [
+            "04:51"
+          ],
+          "observation": "Orthogonal grid pattern of foil lines on the artwork and name, creating a dot-matrix or crosshatch diffraction effect.",
+          "camera_motion": "static",
+          "card_motion": "tilt_horizontal_vertical",
+          "light_motion": "static",
+          "evidence_strength": 0.9
+        }
+      ],
+      "material_components": [
+        {
+          "component": "holographic_foil",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Applied to art and name."
+        },
+        {
+          "component": "directional_foil_grooves",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Orthogonal (horizontal and vertical) lines."
+        },
+        {
+          "component": "metallic_text",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Name has the same prismatic foil treatment."
+        }
+      ],
+      "affected_regions": {
+        "artwork": 1.0,
+        "name": 1.0,
+        "artwork_border": 0.0,
+        "outer_border": 0.0,
+        "background": 0.0,
+        "stars": 0.0,
+        "attribute": 0.0,
+        "type_line": 0.0,
+        "text_box": 0.0,
+        "atk_def": 0.0,
+        "security_hologram": 0.0,
+        "full_surface": 0.0
+      },
+      "enabled_layers": {
+        "printed_base": true,
+        "dielectric_specular": true,
+        "foil_reflection": true,
+        "clear_coat": true,
+        "diffraction": true,
+        "directional_pattern": true,
+        "sparkles": false,
+        "emboss": false,
+        "normal_mapping": false,
+        "micro_normal": false,
+        "parallax": false,
+        "layered_artwork": false,
+        "metallic_text": true,
+        "full_surface_pattern": false,
+        "silver_foil_layer": false,
+        "gold_foil_layer": false,
+        "security_hologram": false
+      },
+      "angular_response": {
+        "primary_dependencies": [
+          "dot(T, H)",
+          "dot(B, H)"
+        ],
+        "secondary_dependencies": [
+          "dot(N, V)"
+        ],
+        "view_dependent": true,
+        "light_dependent": true,
+        "half_vector_dependent": true,
+        "tangent_dependent": true,
+        "bitangent_dependent": true,
+        "response_description": "Highly anisotropic highlights along both the X (tangent) and Y (bitangent) axes. The intersection creates the prismatic 'dot' effect."
+      },
+      "pattern": {
+        "type": "orthogonal_grid",
+        "fixed_in_uv": true,
+        "randomized_per_frame": false,
+        "orientation_degrees": 0.0,
+        "secondary_orientation_degrees": 90.0,
+        "uv_scale": [
+          15.0,
+          15.0
+        ],
+        "frequency": 80.0,
+        "density": 0.9,
+        "element_shape": "grid",
+        "deterministic_seed_required": false,
+        "notes": "Grid must remain perfectly aligned with the card's local axes."
+      },
+      "normalized_parameters": {
+        "foil_reflectivity": 0.9,
+        "foil_opacity": 0.9,
+        "foil_roughness": 0.1,
+        "dielectric_specular": 0.2,
+        "clearcoat_intensity": 0.5,
+        "clearcoat_roughness": 0.1,
+        "rainbow_intensity": 1.0,
+        "rainbow_saturation": 0.95,
+        "base_art_visibility": 0.6,
+        "base_art_darkening": 0.1,
+        "base_art_desaturation": 0.0,
+        "frontal_whitening": 0.0,
+        "grazing_spectrum_strength": 0.0,
+        "sparkle_density": 0.0,
+        "sparkle_sharpness": 0.0,
+        "emboss_mask_strength": 0.0,
+        "normal_strength": 0.0,
+        "micro_normal_strength": 0.0,
+        "view_dependency": 0.9,
+        "light_dependency": 1.0,
+        "fresnel_intensity": 0.8,
+        "anisotropy": 0.9,
+        "pattern_contrast": 0.95,
+        "pattern_opacity": 1.0
+      },
+      "scalar_parameters": {
+        "diffraction_frequency": 15.0,
+        "pattern_frequency": 80.0,
+        "uv_scale_x": 1.0,
+        "uv_scale_y": 1.0,
+        "line_density": 0.9,
+        "sparkle_size_uv": null,
+        "sparkle_cell_count": null,
+        "parallax_scale_uv": null,
+        "layer_depth": null,
+        "height_scale": null,
+        "normal_tile_scale": null,
+        "micro_normal_tile_scale": null,
+        "anti_aliasing_width": 0.02,
+        "pattern_rotation_degrees": 0.0,
+        "groove_rotation_degrees": 0.0,
+        "spectrum_phase_offset": 0.25,
+        "randomized_per_frame": false
+      },
+      "required_textures": [
+        {
+          "texture_id": "tex_mask_art",
+          "purpose": "Isolate artwork",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Bilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_mask_name",
+          "purpose": "Isolate name",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Bilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_spectrum_lut",
+          "purpose": "Rainbow color mapping",
+          "required": true,
+          "format_recommendation": "BC1/RGB8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Bilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        }
+      ],
+      "quality_overrides": {
+        "low": {
+          "enabled_layer_overrides": {
+            "directional_pattern": false,
+            "anisotropy": false
+          },
+          "parameter_overrides": {}
+        },
+        "medium": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        },
+        "high": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        }
+      },
+      "implementation_notes": [
+        "To achieve the crosshatch effect procedurally, calculate the anisotropic highlight twice: once using the Tangent vector, and once using the Bitangent vector. Combine the results (e.g., using max(highlightT, highlightB)) before applying the spectrum LUT."
+      ],
+      "anti_aliasing_notes": [
+        "High risk of moire patterns due to the dense orthogonal grid. Procedural generation must use screen-space derivatives (fwidth) to smooth the grid lines at a distance."
+      ],
+      "validation_frames": [
+        {
+          "timestamp": "04:51",
+          "state": "Catching light",
+          "expected_shader_result": "Distinct horizontal and vertical rainbow lines forming a grid over the artwork.",
+          "calibration_parameters": [
+            "pattern_frequency",
+            "anisotropy"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Are the horizontal and vertical lines perfectly equal in intensity? Assuming yes for the baseline implementation."
+      ],
+      "additional_capture_requests": [
+        "Extreme close-up macro shot of the grid intersection points to determine if one direction overlays the other."
+      ],
+      "spatial_dependencies": [],
+      "randomization": {
+        "randomized_per_frame": false,
+        "time_based_random": false,
+        "seed_space": "UV"
+      },
+      "metallic_text_parameters": {
+        "applicable": true,
+        "color_family": null,
+        "color_linear": null,
+        "reflectivity": 0.9,
+        "roughness": 0.1,
+        "opacity": 0.9,
+        "preliminary": true
+      },
+      "border_metal_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "silver_foil_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "gold_foil_parameters": {
+        "applicable": false,
+        "color_family": "gold",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "prismatic_components": {
+        "horizontal": {
+          "intensity": null,
+          "preliminary": true
+        },
+        "vertical": {
+          "intensity": null,
+          "preliminary": true
+        },
+        "junctions": {
+          "intensity": null,
+          "boost": null,
+          "preliminary": true
+        },
+        "combination_rule": "independent_components_not_max_only"
+      }
+    },
+    {
+      "rarity_id": "speed_duel_prismatic_secret_rare",
+      "display_name": "Speed Duel Prismatic Secret Rare",
+      "classification_status": "observed",
+      "confidence": 0.95,
+      "preliminary": true,
+      "reference_segments": [
+        {
+          "file": "video",
+          "start": "05:37",
+          "end": "05:52",
+          "best_frames": [
+            "05:40"
+          ],
+          "observation": "Orthogonal grid foil pattern on artwork and name, with a distinct Speed Duel watermark visible in the text box.",
+          "camera_motion": "static",
+          "card_motion": "tilt_horizontal_vertical",
+          "light_motion": "static",
+          "evidence_strength": 0.9
+        }
+      ],
+      "material_components": [
+        {
+          "component": "printed_base_layer",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Standard card print visible beneath the foil."
+        },
+        {
+          "component": "holographic_foil",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Rainbow diffraction present on artwork, name, and watermark."
+        },
+        {
+          "component": "directional_foil_grooves",
+          "status": "inferred",
+          "confidence": 0.9,
+          "notes": "Orthogonal grid pattern implies perpendicular micro-grooves."
+        },
+        {
+          "component": "printed_pattern_mask",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Watermark in the text box requires a specific mask."
+        }
+      ],
+      "affected_regions": {
+        "artwork": 1.0,
+        "name": 1.0,
+        "artwork_border": 0.0,
+        "outer_border": 0.0,
+        "background": 0.0,
+        "stars": 0.0,
+        "attribute": 0.0,
+        "type_line": 0.0,
+        "text_box": 1.0,
+        "atk_def": 0.0,
+        "security_hologram": 0.0,
+        "full_surface": 0.0
+      },
+      "enabled_layers": {
+        "printed_base": true,
+        "dielectric_specular": true,
+        "foil_reflection": true,
+        "clear_coat": true,
+        "diffraction": true,
+        "directional_pattern": true,
+        "sparkles": false,
+        "emboss": false,
+        "normal_mapping": false,
+        "micro_normal": false,
+        "parallax": false,
+        "layered_artwork": false,
+        "metallic_text": true,
+        "full_surface_pattern": false,
+        "silver_foil_layer": false,
+        "gold_foil_layer": false,
+        "security_hologram": false
+      },
+      "angular_response": {
+        "primary_dependencies": [
+          "dot(T, H)",
+          "dot(B, H)"
+        ],
+        "secondary_dependencies": [
+          "dot(N, V)"
+        ],
+        "view_dependent": true,
+        "light_dependent": true,
+        "half_vector_dependent": true,
+        "tangent_dependent": true,
+        "bitangent_dependent": true,
+        "response_description": "Anisotropic highlights calculated along both tangent and bitangent vectors to form the orthogonal grid, with a view-dependent spectrum lookup."
+      },
+      "pattern": {
+        "type": "orthogonal_grid",
+        "fixed_in_uv": true,
+        "randomized_per_frame": false,
+        "orientation_degrees": 0.0,
+        "secondary_orientation_degrees": 90.0,
+        "uv_scale": [
+          15.0,
+          15.0
+        ],
+        "frequency": 80.0,
+        "density": 0.9,
+        "element_shape": "grid",
+        "deterministic_seed_required": false,
+        "notes": "Grid must be strictly aligned to UV coordinates."
+      },
+      "normalized_parameters": {
+        "foil_reflectivity": 0.9,
+        "foil_opacity": 0.9,
+        "foil_roughness": 0.1,
+        "dielectric_specular": 0.2,
+        "clearcoat_intensity": 0.5,
+        "clearcoat_roughness": 0.1,
+        "rainbow_intensity": 1.0,
+        "rainbow_saturation": 0.95,
+        "base_art_visibility": 0.6,
+        "base_art_darkening": 0.1,
+        "base_art_desaturation": 0.0,
+        "frontal_whitening": 0.0,
+        "grazing_spectrum_strength": 0.0,
+        "sparkle_density": null,
+        "sparkle_sharpness": null,
+        "emboss_mask_strength": null,
+        "normal_strength": null,
+        "micro_normal_strength": null,
+        "view_dependency": 0.9,
+        "light_dependency": 1.0,
+        "fresnel_intensity": 0.8,
+        "anisotropy": 0.9,
+        "pattern_contrast": 0.95,
+        "pattern_opacity": 1.0
+      },
+      "scalar_parameters": {
+        "diffraction_frequency": 15.0,
+        "pattern_frequency": 80.0,
+        "uv_scale_x": 1.0,
+        "uv_scale_y": 1.0,
+        "line_density": 0.9,
+        "sparkle_size_uv": null,
+        "sparkle_cell_count": null,
+        "parallax_scale_uv": null,
+        "layer_depth": null,
+        "height_scale": null,
+        "normal_tile_scale": null,
+        "micro_normal_tile_scale": null,
+        "anti_aliasing_width": 0.02,
+        "pattern_rotation_degrees": 0.0,
+        "groove_rotation_degrees": 0.0,
+        "spectrum_phase_offset": 0.25,
+        "randomized_per_frame": false
+      },
+      "required_textures": [
+        {
+          "texture_id": "tex_albedo",
+          "purpose": "Base printed artwork",
+          "required": true,
+          "format_recommendation": "BC1/DXT1",
+          "color_space": "sRGB",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_mask_art_name",
+          "purpose": "Isolate artwork and name for foil",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_mask_watermark",
+          "purpose": "Isolate Speed Duel watermark in text box",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        },
+        {
+          "texture_id": "tex_spectrum_lut",
+          "purpose": "Rainbow color mapping",
+          "required": true,
+          "format_recommendation": "BC1/RGB8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Bilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        }
+      ],
+      "quality_overrides": {
+        "low": {
+          "enabled_layer_overrides": {
+            "directional_pattern": false,
+            "anisotropy": false
+          },
+          "parameter_overrides": {}
+        },
+        "medium": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        },
+        "high": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        }
+      },
+      "implementation_notes": [
+        "The watermark mask should be multiplied with the foil reflection logic, but only applied within the text box UV bounds.",
+        "Combine tangent and bitangent anisotropic highlights using max() to form the grid."
+      ],
+      "anti_aliasing_notes": [
+        "High risk of moire on the orthogonal grid. Use fwidth() on the procedural grid coordinates to smooth lines at grazing angles or distances."
+      ],
+      "validation_frames": [
+        {
+          "timestamp": "05:40",
+          "state": "Tilted to show watermark",
+          "expected_shader_result": "Orthogonal rainbow grid visible on art, name, and specifically spelling 'SPEED DUEL' in the text box.",
+          "calibration_parameters": [
+            "pattern_contrast",
+            "anisotropy"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Does the watermark have a different groove orientation than the main art? Assumed identical for now."
+      ],
+      "additional_capture_requests": [
+        "Macro shot of the watermark to verify if the foil pattern inside the letters differs from the artwork."
+      ],
+      "spatial_dependencies": [],
+      "randomization": {
+        "randomized_per_frame": false,
+        "time_based_random": false,
+        "seed_space": "UV"
+      },
+      "metallic_text_parameters": {
+        "applicable": false,
+        "color_family": null,
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "border_metal_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "silver_foil_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "gold_foil_parameters": {
+        "applicable": false,
+        "color_family": "gold",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "prismatic_components": {
+        "horizontal": {
+          "intensity": null,
+          "preliminary": true
+        },
+        "vertical": {
+          "intensity": null,
+          "preliminary": true
+        },
+        "junctions": {
+          "intensity": null,
+          "boost": null,
+          "preliminary": true
+        },
+        "combination_rule": "independent_components_not_max_only"
+      }
+    },
+    {
+      "rarity_id": "platinum_secret_rare",
+      "display_name": "Platinum Secret Rare",
+      "classification_status": "observed",
+      "confidence": 0.9,
+      "preliminary": true,
+      "reference_segments": [
+        {
+          "file": "video",
+          "start": "05:53",
+          "end": "06:32",
+          "best_frames": [
+            "05:56"
+          ],
+          "observation": "Diagonal secret rare foil on artwork, combined with full silver metallic borders.",
+          "camera_motion": "static",
+          "card_motion": "tilt_horizontal_vertical",
+          "light_motion": "static",
+          "evidence_strength": 0.85
+        }
+      ],
+      "material_components": [
+        {
+          "component": "printed_base_layer",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Standard print."
+        },
+        {
+          "component": "holographic_foil",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Diagonal rainbow on artwork."
+        },
+        {
+          "component": "directional_foil_grooves",
+          "status": "inferred",
+          "confidence": 0.9,
+          "notes": "Diagonal lines."
+        },
+        {
+          "component": "metallic_foil",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Silver borders."
+        }
+      ],
+      "affected_regions": {
+        "artwork": 1.0,
+        "name": 1.0,
+        "artwork_border": 1.0,
+        "outer_border": 1.0,
+        "background": 0.0,
+        "stars": 0.0,
+        "attribute": 0.0,
+        "type_line": 0.0,
+        "text_box": 0.0,
+        "atk_def": 0.0,
+        "security_hologram": 0.0,
+        "full_surface": 0.0
+      },
+      "enabled_layers": {
+        "printed_base": true,
+        "dielectric_specular": true,
+        "foil_reflection": true,
+        "clear_coat": true,
+        "diffraction": true,
+        "directional_pattern": true,
+        "sparkles": false,
+        "emboss": false,
+        "normal_mapping": false,
+        "micro_normal": false,
+        "parallax": false,
+        "layered_artwork": false,
+        "metallic_text": true,
+        "full_surface_pattern": false,
+        "silver_foil_layer": true,
+        "gold_foil_layer": false,
+        "security_hologram": false
+      },
+      "angular_response": {
+        "primary_dependencies": [
+          "dot(T, H)"
+        ],
+        "secondary_dependencies": [
+          "dot(N, V)"
+        ],
+        "view_dependent": true,
+        "light_dependent": true,
+        "half_vector_dependent": true,
+        "tangent_dependent": true,
+        "bitangent_dependent": false,
+        "response_description": "Anisotropic rainbow highlight on artwork; isotropic silver metallic highlight on borders."
+      },
+      "pattern": {
+        "type": "diagonal_lines",
+        "fixed_in_uv": true,
+        "randomized_per_frame": false,
+        "orientation_degrees": -45.0,
+        "secondary_orientation_degrees": null,
+        "uv_scale": [
+          10.0,
+          10.0
+        ],
+        "frequency": 50.0,
+        "density": 0.8,
+        "element_shape": "line",
+        "deterministic_seed_required": false,
+        "notes": "Lines run top-left to bottom-right."
+      },
+      "normalized_parameters": {
+        "foil_reflectivity": 0.9,
+        "foil_opacity": 0.9,
+        "foil_roughness": 0.15,
+        "dielectric_specular": 0.2,
+        "clearcoat_intensity": 0.5,
+        "clearcoat_roughness": 0.1,
+        "rainbow_intensity": 1.0,
+        "rainbow_saturation": 0.9,
+        "base_art_visibility": 0.7,
+        "base_art_darkening": 0.1,
+        "base_art_desaturation": 0.0,
+        "frontal_whitening": 0.0,
+        "grazing_spectrum_strength": 0.0,
+        "sparkle_density": null,
+        "sparkle_sharpness": null,
+        "emboss_mask_strength": null,
+        "normal_strength": null,
+        "micro_normal_strength": null,
+        "view_dependency": 0.8,
+        "light_dependency": 1.0,
+        "fresnel_intensity": 0.8,
+        "anisotropy": 0.95,
+        "pattern_contrast": 0.9,
+        "pattern_opacity": 1.0
+      },
+      "scalar_parameters": {
+        "diffraction_frequency": 12.0,
+        "pattern_frequency": 60.0,
+        "uv_scale_x": 1.0,
+        "uv_scale_y": 1.0,
+        "line_density": 0.8,
+        "sparkle_size_uv": null,
+        "sparkle_cell_count": null,
+        "parallax_scale_uv": null,
+        "layer_depth": null,
+        "height_scale": null,
+        "normal_tile_scale": null,
+        "micro_normal_tile_scale": null,
+        "anti_aliasing_width": 0.02,
+        "pattern_rotation_degrees": -45.0,
+        "groove_rotation_degrees": -45.0,
+        "spectrum_phase_offset": 0.2,
+        "randomized_per_frame": false
+      },
+      "required_textures": [
+        {
+          "texture_id": "tex_albedo",
+          "purpose": "Base printed artwork",
+          "required": true,
+          "format_recommendation": "BC1/DXT1",
+          "color_space": "sRGB",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_mask_art",
+          "purpose": "Isolate artwork for diagonal foil",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_mask_borders",
+          "purpose": "Isolate borders for silver foil",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_spectrum_lut",
+          "purpose": "Rainbow color mapping",
+          "required": true,
+          "format_recommendation": "BC1/RGB8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Bilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        }
+      ],
+      "quality_overrides": {
+        "low": {
+          "enabled_layer_overrides": {
+            "anisotropy": false
+          },
+          "parameter_overrides": {}
+        },
+        "medium": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        },
+        "high": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        }
+      },
+      "implementation_notes": [
+        "Requires two distinct foil evaluations: one anisotropic with diffraction for the art, and one isotropic without diffraction for the borders.",
+        "Blend these two evaluations using their respective masks before final composite."
+      ],
+      "anti_aliasing_notes": [
+        "Procedural diagonal lines require fwidth() smoothing."
+      ],
+      "validation_frames": [
+        {
+          "timestamp": "05:56",
+          "state": "Tilted to show borders and art",
+          "expected_shader_result": "Borders reflect bright silver without rainbow; artwork reflects diagonal rainbow lines.",
+          "calibration_parameters": [
+            "foil_reflectivity",
+            "anisotropy"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Does the diagonal pattern bleed slightly into the silver borders? Assuming strict separation based on video."
+      ],
+      "additional_capture_requests": [
+        "Close up of the boundary between the artwork and the silver border."
+      ],
+      "spatial_dependencies": [],
+      "randomization": {
+        "randomized_per_frame": false,
+        "time_based_random": false,
+        "seed_space": "UV"
+      },
+      "metallic_text_parameters": {
+        "applicable": false,
+        "color_family": null,
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "border_metal_parameters": {
+        "applicable": true,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": 0.9,
+        "roughness": 0.15,
+        "opacity": 0.9,
+        "preliminary": true
+      },
+      "silver_foil_parameters": {
+        "applicable": true,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": 0.9,
+        "roughness": 0.15,
+        "opacity": 0.9,
+        "preliminary": true
+      },
+      "gold_foil_parameters": {
+        "applicable": false,
+        "color_family": "gold",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      }
+    },
+    {
+      "rarity_id": "gold_ultra_rare",
+      "display_name": "Gold Ultra Rare",
+      "classification_status": "observed",
+      "confidence": 0.95,
+      "preliminary": true,
+      "reference_segments": [
+        {
+          "file": "video",
+          "start": "06:33",
+          "end": "07:36",
+          "best_frames": [
+            "06:38"
+          ],
+          "observation": "Gold metallic borders, level stars, and attribute. Holographic smooth rainbow on artwork.",
+          "camera_motion": "static",
+          "card_motion": "tilt_horizontal_vertical",
+          "light_motion": "static",
+          "evidence_strength": 0.9
+        }
+      ],
+      "material_components": [
+        {
+          "component": "printed_base_layer",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Standard print."
+        },
+        {
+          "component": "holographic_foil",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Smooth rainbow on artwork."
+        },
+        {
+          "component": "metallic_foil",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Gold tinted foil on borders and icons."
+        }
+      ],
+      "affected_regions": {
+        "artwork": 1.0,
+        "name": 1.0,
+        "artwork_border": 1.0,
+        "outer_border": 1.0,
+        "background": 0.0,
+        "stars": 1.0,
+        "attribute": 1.0,
+        "type_line": 0.0,
+        "text_box": 0.0,
+        "atk_def": 0.0,
+        "security_hologram": 0.0,
+        "full_surface": 0.0
+      },
+      "enabled_layers": {
+        "printed_base": true,
+        "dielectric_specular": true,
+        "foil_reflection": true,
+        "clear_coat": true,
+        "diffraction": true,
+        "directional_pattern": false,
+        "sparkles": false,
+        "emboss": false,
+        "normal_mapping": false,
+        "micro_normal": false,
+        "parallax": false,
+        "layered_artwork": false,
+        "metallic_text": true,
+        "full_surface_pattern": false,
+        "silver_foil_layer": false,
+        "gold_foil_layer": true,
+        "security_hologram": false
+      },
+      "angular_response": {
+        "primary_dependencies": [
+          "dot(N, H)"
+        ],
+        "secondary_dependencies": [
+          "dot(N, V)"
+        ],
+        "view_dependent": true,
+        "light_dependent": true,
+        "half_vector_dependent": true,
+        "tangent_dependent": false,
+        "bitangent_dependent": false,
+        "response_description": "Smooth holographic response on art; isotropic gold metallic response on borders and icons."
+      },
+      "pattern": {
+        "type": "none",
+        "fixed_in_uv": true,
+        "randomized_per_frame": false,
+        "orientation_degrees": null,
+        "secondary_orientation_degrees": null,
+        "uv_scale": [
+          1.0,
+          1.0
+        ],
+        "frequency": null,
+        "density": null,
+        "element_shape": null,
+        "deterministic_seed_required": false,
+        "notes": "No procedural pattern."
+      },
+      "normalized_parameters": {
+        "foil_reflectivity": 0.8,
+        "foil_opacity": 0.9,
+        "foil_roughness": 0.2,
+        "dielectric_specular": 0.5,
+        "clearcoat_intensity": 0.4,
+        "clearcoat_roughness": 0.3,
+        "rainbow_intensity": 0.85,
+        "rainbow_saturation": 0.85,
+        "base_art_visibility": 0.8,
+        "base_art_darkening": 0.0,
+        "base_art_desaturation": 0.0,
+        "frontal_whitening": 0.0,
+        "grazing_spectrum_strength": 0.0,
+        "sparkle_density": null,
+        "sparkle_sharpness": null,
+        "emboss_mask_strength": null,
+        "normal_strength": null,
+        "micro_normal_strength": null,
+        "view_dependency": 0.8,
+        "light_dependency": 1.0,
+        "fresnel_intensity": 0.5,
+        "anisotropy": 0.0,
+        "pattern_contrast": 0.0,
+        "pattern_opacity": 0.0
+      },
+      "scalar_parameters": {
+        "diffraction_frequency": 3.0,
+        "pattern_frequency": null,
+        "uv_scale_x": 1.0,
+        "uv_scale_y": 1.0,
+        "line_density": null,
+        "sparkle_size_uv": null,
+        "sparkle_cell_count": null,
+        "parallax_scale_uv": null,
+        "layer_depth": null,
+        "height_scale": null,
+        "normal_tile_scale": null,
+        "micro_normal_tile_scale": null,
+        "anti_aliasing_width": null,
+        "pattern_rotation_degrees": null,
+        "groove_rotation_degrees": 0.0,
+        "spectrum_phase_offset": 0.0,
+        "randomized_per_frame": false
+      },
+      "required_textures": [
+        {
+          "texture_id": "tex_albedo",
+          "purpose": "Base printed artwork",
+          "required": true,
+          "format_recommendation": "BC1/DXT1",
+          "color_space": "sRGB",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_mask_art",
+          "purpose": "Isolate artwork for holo effect",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_mask_gold_elements",
+          "purpose": "Isolate borders, stars, attribute for gold foil",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_spectrum_lut",
+          "purpose": "Rainbow color mapping",
+          "required": true,
+          "format_recommendation": "BC1/RGB8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Bilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        }
+      ],
+      "quality_overrides": {
+        "low": {
+          "enabled_layer_overrides": {
+            "diffraction": false
+          },
+          "parameter_overrides": {}
+        },
+        "medium": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        },
+        "high": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        }
+      },
+      "implementation_notes": [
+        "Similar to Platinum Secret, but the border mask must be tinted with a gold color vector.",
+        "The gold mask must include the level stars and attribute icon, which requires precise masking."
+      ],
+      "anti_aliasing_notes": [
+        "Standard MSAA/TAA."
+      ],
+      "validation_frames": [
+        {
+          "timestamp": "06:38",
+          "state": "Tilted to show gold borders",
+          "expected_shader_result": "Borders, stars, and attribute reflect bright gold. Art reflects smooth rainbow.",
+          "calibration_parameters": [
+            "foil_reflectivity"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Are the stars and attribute perfectly flat, or do they have micro-embossing? Assumed flat.",
+        "Source tangent-direction terms are retained as unconfirmed provenance and disabled in the isotropic baseline."
+      ],
+      "additional_capture_requests": [
+        "Macro shot of the level stars to check for embossing."
+      ],
+      "spatial_dependencies": [],
+      "randomization": {
+        "randomized_per_frame": false,
+        "time_based_random": false,
+        "seed_space": "UV"
+      },
+      "source_directional_dependencies_unconfirmed": [
+        "dot(V, T)"
+      ],
+      "optional_directional_phase": {
+        "enabled": false,
+        "phase_offset": null,
+        "preliminary": true
+      },
+      "metallic_text_parameters": {
+        "applicable": false,
+        "color_family": null,
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "border_metal_parameters": {
+        "applicable": true,
+        "color_family": "gold",
+        "color_linear": null,
+        "reflectivity": 0.8,
+        "roughness": 0.2,
+        "opacity": 0.9,
+        "preliminary": true
+      },
+      "silver_foil_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "gold_foil_parameters": {
+        "applicable": true,
+        "color_family": "gold",
+        "color_linear": null,
+        "reflectivity": 0.8,
+        "roughness": 0.2,
+        "opacity": 0.9,
+        "preliminary": true
+      }
+    },
+    {
+      "rarity_id": "gold_movie_pack",
+      "display_name": "Gold Movie Pack",
+      "classification_status": "observed",
+      "confidence": 0.9,
+      "preliminary": true,
+      "reference_segments": [
+        {
+          "file": "video",
+          "start": "07:37",
+          "end": "08:43",
+          "best_frames": [
+            "07:42"
+          ],
+          "observation": "Gold borders combined with Secret Rare diagonal foil pattern on the artwork.",
+          "camera_motion": "static",
+          "card_motion": "tilt_horizontal_vertical",
+          "light_motion": "static",
+          "evidence_strength": 0.85
+        }
+      ],
+      "material_components": [
+        {
+          "component": "printed_base_layer",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Standard print."
+        },
+        {
+          "component": "holographic_foil",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Diagonal rainbow on artwork."
+        },
+        {
+          "component": "directional_foil_grooves",
+          "status": "inferred",
+          "confidence": 0.9,
+          "notes": "Diagonal lines."
+        },
+        {
+          "component": "metallic_foil",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Gold borders."
+        }
+      ],
+      "affected_regions": {
+        "artwork": 1.0,
+        "name": 1.0,
+        "artwork_border": 1.0,
+        "outer_border": 1.0,
+        "background": 0.0,
+        "stars": 1.0,
+        "attribute": 1.0,
+        "type_line": 0.0,
+        "text_box": 0.0,
+        "atk_def": 0.0,
+        "security_hologram": 0.0,
+        "full_surface": 0.0
+      },
+      "enabled_layers": {
+        "printed_base": true,
+        "dielectric_specular": true,
+        "foil_reflection": true,
+        "clear_coat": true,
+        "diffraction": true,
+        "directional_pattern": true,
+        "sparkles": false,
+        "emboss": false,
+        "normal_mapping": false,
+        "micro_normal": false,
+        "parallax": false,
+        "layered_artwork": false,
+        "metallic_text": true,
+        "full_surface_pattern": false,
+        "silver_foil_layer": false,
+        "gold_foil_layer": true,
+        "security_hologram": false
+      },
+      "angular_response": {
+        "primary_dependencies": [
+          "dot(T, H)"
+        ],
+        "secondary_dependencies": [
+          "dot(N, V)"
+        ],
+        "view_dependent": true,
+        "light_dependent": true,
+        "half_vector_dependent": true,
+        "tangent_dependent": true,
+        "bitangent_dependent": false,
+        "response_description": "Anisotropic rainbow highlight on artwork (diagonal); isotropic gold metallic response on borders."
+      },
+      "pattern": {
+        "type": "diagonal_lines",
+        "fixed_in_uv": true,
+        "randomized_per_frame": false,
+        "orientation_degrees": -45.0,
+        "secondary_orientation_degrees": null,
+        "uv_scale": [
+          10.0,
+          10.0
+        ],
+        "frequency": 50.0,
+        "density": 0.8,
+        "element_shape": "line",
+        "deterministic_seed_required": false,
+        "notes": "Lines run top-left to bottom-right."
+      },
+      "normalized_parameters": {
+        "foil_reflectivity": 0.9,
+        "foil_opacity": 0.9,
+        "foil_roughness": 0.15,
+        "dielectric_specular": 0.2,
+        "clearcoat_intensity": 0.5,
+        "clearcoat_roughness": 0.1,
+        "rainbow_intensity": 1.0,
+        "rainbow_saturation": 0.9,
+        "base_art_visibility": 0.7,
+        "base_art_darkening": 0.1,
+        "base_art_desaturation": 0.0,
+        "frontal_whitening": 0.0,
+        "grazing_spectrum_strength": 0.0,
+        "sparkle_density": null,
+        "sparkle_sharpness": null,
+        "emboss_mask_strength": null,
+        "normal_strength": null,
+        "micro_normal_strength": null,
+        "view_dependency": 0.8,
+        "light_dependency": 1.0,
+        "fresnel_intensity": 0.8,
+        "anisotropy": 0.95,
+        "pattern_contrast": 0.9,
+        "pattern_opacity": 1.0
+      },
+      "scalar_parameters": {
+        "diffraction_frequency": 12.0,
+        "pattern_frequency": 60.0,
+        "uv_scale_x": 1.0,
+        "uv_scale_y": 1.0,
+        "line_density": 0.8,
+        "sparkle_size_uv": null,
+        "sparkle_cell_count": null,
+        "parallax_scale_uv": null,
+        "layer_depth": null,
+        "height_scale": null,
+        "normal_tile_scale": null,
+        "micro_normal_tile_scale": null,
+        "anti_aliasing_width": 0.02,
+        "pattern_rotation_degrees": -45.0,
+        "groove_rotation_degrees": -45.0,
+        "spectrum_phase_offset": 0.2,
+        "randomized_per_frame": false
+      },
+      "required_textures": [
+        {
+          "texture_id": "tex_albedo",
+          "purpose": "Base printed artwork",
+          "required": true,
+          "format_recommendation": "BC1/DXT1",
+          "color_space": "sRGB",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_mask_art",
+          "purpose": "Isolate artwork for diagonal foil",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_mask_gold_elements",
+          "purpose": "Isolate borders, stars, attribute for gold foil",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_spectrum_lut",
+          "purpose": "Rainbow color mapping",
+          "required": true,
+          "format_recommendation": "BC1/RGB8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Bilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        }
+      ],
+      "quality_overrides": {
+        "low": {
+          "enabled_layer_overrides": {
+            "anisotropy": false
+          },
+          "parameter_overrides": {}
+        },
+        "medium": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        },
+        "high": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        }
+      },
+      "implementation_notes": [
+        "This is essentially a combination of Gold Ultra Rare borders and Secret Rare artwork.",
+        "Ensure the diagonal pattern does not bleed into the gold borders."
+      ],
+      "anti_aliasing_notes": [
+        "Procedural diagonal lines require fwidth() smoothing."
+      ],
+      "validation_frames": [
+        {
+          "timestamp": "07:42",
+          "state": "Tilted to show borders and art",
+          "expected_shader_result": "Borders reflect bright gold without rainbow; artwork reflects diagonal rainbow lines.",
+          "calibration_parameters": [
+            "foil_reflectivity",
+            "anisotropy"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Does the diagonal pattern overlap the gold borders? Assumed no based on video."
+      ],
+      "additional_capture_requests": [
+        "Close up of the boundary between the artwork and the gold border."
+      ],
+      "spatial_dependencies": [],
+      "randomization": {
+        "randomized_per_frame": false,
+        "time_based_random": false,
+        "seed_space": "UV"
+      },
+      "metallic_text_parameters": {
+        "applicable": false,
+        "color_family": null,
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "border_metal_parameters": {
+        "applicable": true,
+        "color_family": "gold",
+        "color_linear": null,
+        "reflectivity": 0.9,
+        "roughness": 0.15,
+        "opacity": 0.9,
+        "preliminary": true
+      },
+      "silver_foil_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "gold_foil_parameters": {
+        "applicable": true,
+        "color_family": "gold",
+        "color_linear": null,
+        "reflectivity": 0.9,
+        "roughness": 0.15,
+        "opacity": 0.9,
+        "preliminary": true
+      }
+    },
+    {
+      "rarity_id": "starfoil_rare",
+      "display_name": "Starfoil Rare",
+      "classification_status": "observed",
+      "confidence": 0.9,
+      "preliminary": true,
+      "reference_segments": [
+        {
+          "file": "video",
+          "start": "08:44",
+          "end": "08:45",
+          "best_frames": [
+            "08:45"
+          ],
+          "observation": "Full surface covered in a repeating star pattern. The stars themselves do not move, but their internal brightness and rainbow color shift as the card moves.",
+          "camera_motion": "static",
+          "card_motion": "tilt_horizontal_vertical",
+          "light_motion": "static",
+          "evidence_strength": 0.6
+        }
+      ],
+      "material_components": [
+        {
+          "component": "printed_base_layer",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Standard print visible underneath the foil."
+        },
+        {
+          "component": "holographic_foil",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Rainbow diffraction present inside the pattern elements."
+        },
+        {
+          "component": "printed_pattern_mask",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Static geometric mask of stars."
+        }
+      ],
+      "affected_regions": {
+        "artwork": 1.0,
+        "name": 1.0,
+        "artwork_border": 1.0,
+        "outer_border": 1.0,
+        "background": 1.0,
+        "stars": 1.0,
+        "attribute": 1.0,
+        "type_line": 1.0,
+        "text_box": 1.0,
+        "atk_def": 1.0,
+        "security_hologram": 0.0,
+        "full_surface": 1.0
+      },
+      "enabled_layers": {
+        "printed_base": true,
+        "dielectric_specular": true,
+        "foil_reflection": true,
+        "clear_coat": true,
+        "diffraction": true,
+        "directional_pattern": false,
+        "sparkles": false,
+        "emboss": false,
+        "normal_mapping": false,
+        "micro_normal": false,
+        "parallax": false,
+        "layered_artwork": false,
+        "metallic_text": false,
+        "full_surface_pattern": true,
+        "silver_foil_layer": false,
+        "gold_foil_layer": false,
+        "security_hologram": false
+      },
+      "angular_response": {
+        "primary_dependencies": [
+          "dot(N, H)"
+        ],
+        "secondary_dependencies": [
+          "dot(N, V)",
+          "dot(N, L)"
+        ],
+        "view_dependent": true,
+        "light_dependent": true,
+        "half_vector_dependent": true,
+        "tangent_dependent": false,
+        "bitangent_dependent": false,
+        "response_description": "Brightness and diffraction color inside the star elements depend on N, V, L, and H. The coordinates of the stars are strictly fixed in UV space."
+      },
+      "pattern": {
+        "type": "starfoil",
+        "fixed_in_uv": true,
+        "randomized_per_frame": false,
+        "orientation_degrees": 0.0,
+        "secondary_orientation_degrees": null,
+        "uv_scale": [
+          8.0,
+          12.0
+        ],
+        "frequency": 20.0,
+        "density": 0.6,
+        "element_shape": "star",
+        "deterministic_seed_required": false,
+        "notes": "Repeating star shapes. Static geometric mask in UV space. Color and brightness shift inside the mask."
+      },
+      "normalized_parameters": {
+        "foil_reflectivity": 0.7,
+        "foil_opacity": 0.8,
+        "foil_roughness": 0.15,
+        "dielectric_specular": 0.3,
+        "clearcoat_intensity": 0.5,
+        "clearcoat_roughness": 0.1,
+        "rainbow_intensity": 0.9,
+        "rainbow_saturation": 0.85,
+        "base_art_visibility": 0.7,
+        "base_art_darkening": 0.0,
+        "base_art_desaturation": 0.0,
+        "frontal_whitening": 0.0,
+        "grazing_spectrum_strength": 0.0,
+        "sparkle_density": null,
+        "sparkle_sharpness": null,
+        "emboss_mask_strength": null,
+        "normal_strength": null,
+        "micro_normal_strength": null,
+        "view_dependency": 0.8,
+        "light_dependency": 1.0,
+        "fresnel_intensity": 0.6,
+        "anisotropy": 0.0,
+        "pattern_contrast": 1.0,
+        "pattern_opacity": 0.9
+      },
+      "scalar_parameters": {
+        "diffraction_frequency": 4.0,
+        "pattern_frequency": 20.0,
+        "uv_scale_x": 8.0,
+        "uv_scale_y": 12.0,
+        "line_density": null,
+        "sparkle_size_uv": null,
+        "sparkle_cell_count": null,
+        "parallax_scale_uv": null,
+        "layer_depth": null,
+        "height_scale": null,
+        "normal_tile_scale": null,
+        "micro_normal_tile_scale": null,
+        "anti_aliasing_width": 0.02,
+        "pattern_rotation_degrees": 0.0,
+        "groove_rotation_degrees": null,
+        "spectrum_phase_offset": 0.0,
+        "randomized_per_frame": false
+      },
+      "required_textures": [
+        {
+          "texture_id": "tex_albedo",
+          "purpose": "Base printed artwork",
+          "required": true,
+          "format_recommendation": "BC1/DXT1",
+          "color_space": "sRGB",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_pattern_starfoil",
+          "purpose": "Static geometric mask for stars",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true,
+          "channel_mapping": {
+            "R": "coverage"
+          }
+        },
+        {
+          "texture_id": "tex_spectrum_lut",
+          "purpose": "Rainbow color mapping",
+          "required": true,
+          "format_recommendation": "BC1/RGB8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Bilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        }
+      ],
+      "quality_overrides": {
+        "low": {
+          "enabled_layer_overrides": {
+            "diffraction": false
+          },
+          "parameter_overrides": {
+            "pattern_opacity": 0.5
+          }
+        },
+        "medium": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        },
+        "high": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        }
+      },
+      "implementation_notes": [
+        "Do not use time-based or screen-space random for the pattern. It must be locked to the card's UVs.",
+        "The pattern texture acts as a mask. Calculate the diffraction and specular reflection globally, then multiply by the pattern mask."
+      ],
+      "anti_aliasing_notes": [
+        "Must use fwidth, mipmaps, textureGrad, subpixel fade, and LOD-based simplification for the star pattern to prevent moire and shimmering at grazing angles."
+      ],
+      "validation_frames": [
+        {
+          "timestamp": "08:45",
+          "state": "Tilted to reveal stars",
+          "expected_shader_result": "Stars are visible across the entire card except the security hologram. Stars have a rainbow gradient inside them.",
+          "calibration_parameters": [
+            "pattern_opacity",
+            "uv_scale_x",
+            "uv_scale_y"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Exact scale and density of the stars. Marked as preliminary."
+      ],
+      "additional_capture_requests": [
+        "High-resolution flat scan of the card to extract the exact star pattern mask."
+      ],
+      "spatial_dependencies": [
+        "texture_pattern"
+      ],
+      "randomization": {
+        "randomized_per_frame": false,
+        "time_based_random": false,
+        "seed_space": "UV"
+      },
+      "metallic_text_parameters": {
+        "applicable": false,
+        "color_family": null,
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "border_metal_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "silver_foil_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "gold_foil_parameters": {
+        "applicable": false,
+        "color_family": "gold",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      }
+    },
+    {
+      "rarity_id": "shatterfoil_rare",
+      "display_name": "Shatterfoil Rare",
+      "classification_status": "observed",
+      "confidence": 0.9,
+      "preliminary": true,
+      "reference_segments": [
+        {
+          "file": "video",
+          "start": "08:46",
+          "end": "08:47",
+          "best_frames": [
+            "08:46"
+          ],
+          "observation": "Full surface covered in a shattered glass polygon pattern. The shards are static, but the reflection inside them changes.",
+          "camera_motion": "static",
+          "card_motion": "tilt_horizontal_vertical",
+          "light_motion": "static",
+          "evidence_strength": 0.6
+        }
+      ],
+      "material_components": [
+        {
+          "component": "printed_base_layer",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Standard print visible underneath."
+        },
+        {
+          "component": "holographic_foil",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Rainbow diffraction present inside the shards."
+        },
+        {
+          "component": "printed_pattern_mask",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Static geometric mask of shattered glass."
+        }
+      ],
+      "affected_regions": {
+        "artwork": 1.0,
+        "name": 1.0,
+        "artwork_border": 1.0,
+        "outer_border": 1.0,
+        "background": 1.0,
+        "stars": 1.0,
+        "attribute": 1.0,
+        "type_line": 1.0,
+        "text_box": 1.0,
+        "atk_def": 1.0,
+        "security_hologram": 0.0,
+        "full_surface": 1.0
+      },
+      "enabled_layers": {
+        "printed_base": true,
+        "dielectric_specular": true,
+        "foil_reflection": true,
+        "clear_coat": true,
+        "diffraction": true,
+        "directional_pattern": false,
+        "sparkles": false,
+        "emboss": false,
+        "normal_mapping": false,
+        "micro_normal": false,
+        "parallax": false,
+        "layered_artwork": false,
+        "metallic_text": false,
+        "full_surface_pattern": true,
+        "silver_foil_layer": false,
+        "gold_foil_layer": false,
+        "security_hologram": false
+      },
+      "angular_response": {
+        "primary_dependencies": [
+          "dot(N, H)"
+        ],
+        "secondary_dependencies": [
+          "dot(N, V)",
+          "dot(N, L)"
+        ],
+        "view_dependent": true,
+        "light_dependent": true,
+        "half_vector_dependent": true,
+        "tangent_dependent": false,
+        "bitangent_dependent": false,
+        "response_description": "Brightness and diffraction color inside the polygon shards depend on N, V, L, and H. The coordinates of the shards are strictly fixed in UV space."
+      },
+      "pattern": {
+        "type": "shatterfoil",
+        "fixed_in_uv": true,
+        "randomized_per_frame": false,
+        "orientation_degrees": 0.0,
+        "secondary_orientation_degrees": null,
+        "uv_scale": [
+          4.0,
+          6.0
+        ],
+        "frequency": 10.0,
+        "density": 1.0,
+        "element_shape": "polygon_shards",
+        "deterministic_seed_required": false,
+        "notes": "Voronoi-like shattered glass pattern. Static geometric mask in UV space. Color and brightness shift inside the mask."
+      },
+      "normalized_parameters": {
+        "foil_reflectivity": 0.75,
+        "foil_opacity": 0.85,
+        "foil_roughness": 0.1,
+        "dielectric_specular": 0.3,
+        "clearcoat_intensity": 0.5,
+        "clearcoat_roughness": 0.1,
+        "rainbow_intensity": 0.9,
+        "rainbow_saturation": 0.85,
+        "base_art_visibility": 0.6,
+        "base_art_darkening": 0.0,
+        "base_art_desaturation": 0.0,
+        "frontal_whitening": 0.0,
+        "grazing_spectrum_strength": 0.0,
+        "sparkle_density": null,
+        "sparkle_sharpness": null,
+        "emboss_mask_strength": null,
+        "normal_strength": null,
+        "micro_normal_strength": null,
+        "view_dependency": 0.8,
+        "light_dependency": 1.0,
+        "fresnel_intensity": 0.6,
+        "anisotropy": 0.0,
+        "pattern_contrast": 1.0,
+        "pattern_opacity": 0.9
+      },
+      "scalar_parameters": {
+        "diffraction_frequency": 4.0,
+        "pattern_frequency": 10.0,
+        "uv_scale_x": 4.0,
+        "uv_scale_y": 6.0,
+        "line_density": null,
+        "sparkle_size_uv": null,
+        "sparkle_cell_count": null,
+        "parallax_scale_uv": null,
+        "layer_depth": null,
+        "height_scale": null,
+        "normal_tile_scale": null,
+        "micro_normal_tile_scale": null,
+        "anti_aliasing_width": 0.02,
+        "pattern_rotation_degrees": 0.0,
+        "groove_rotation_degrees": null,
+        "spectrum_phase_offset": 0.0,
+        "randomized_per_frame": false
+      },
+      "required_textures": [
+        {
+          "texture_id": "tex_albedo",
+          "purpose": "Base printed artwork",
+          "required": true,
+          "format_recommendation": "BC1/DXT1",
+          "color_space": "sRGB",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_pattern_shatterfoil",
+          "purpose": "Static geometric mask for shattered glass",
+          "required": true,
+          "format_recommendation": "RGBA8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true,
+          "channel_mapping": {
+            "R": "coverage",
+            "G": "local_orientation",
+            "B": "spectrum_phase",
+            "A": "intensity_variation"
+          },
+          "permanent_per_element_data": [
+            "local_orientation",
+            "spectrum_phase",
+            "intensity_variation"
+          ]
+        },
+        {
+          "texture_id": "tex_spectrum_lut",
+          "purpose": "Rainbow color mapping",
+          "required": true,
+          "format_recommendation": "BC1/RGB8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Bilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        }
+      ],
+      "quality_overrides": {
+        "low": {
+          "enabled_layer_overrides": {
+            "diffraction": false
+          },
+          "parameter_overrides": {
+            "pattern_opacity": 0.5
+          }
+        },
+        "medium": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        },
+        "high": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        }
+      },
+      "implementation_notes": [
+        "Do not use time-based or screen-space random for the pattern. It must be locked to the card's UVs.",
+        "The pattern texture acts as a mask. Calculate the diffraction and specular reflection globally, then multiply by the pattern mask."
+      ],
+      "anti_aliasing_notes": [
+        "Must use fwidth, mipmaps, textureGrad, subpixel fade, and LOD-based simplification for the shatter pattern to prevent moire and shimmering at grazing angles."
+      ],
+      "validation_frames": [
+        {
+          "timestamp": "08:46",
+          "state": "Tilted to reveal shards",
+          "expected_shader_result": "Shattered glass polygons are visible across the entire card except the security hologram. Shards have a rainbow gradient inside them.",
+          "calibration_parameters": [
+            "pattern_opacity",
+            "uv_scale_x",
+            "uv_scale_y"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Exact scale of the shards. Marked as preliminary."
+      ],
+      "additional_capture_requests": [
+        "High-resolution flat scan of the card to extract the exact shatter pattern mask."
+      ],
+      "spatial_dependencies": [
+        "texture_pattern"
+      ],
+      "randomization": {
+        "randomized_per_frame": false,
+        "time_based_random": false,
+        "seed_space": "UV"
+      },
+      "metallic_text_parameters": {
+        "applicable": false,
+        "color_family": null,
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "border_metal_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "silver_foil_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "gold_foil_parameters": {
+        "applicable": false,
+        "color_family": "gold",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      }
+    },
+    {
+      "rarity_id": "mosaic_rare",
+      "display_name": "Mosaic Rare",
+      "classification_status": "observed",
+      "confidence": 0.9,
+      "preliminary": true,
+      "reference_segments": [
+        {
+          "file": "video",
+          "start": "08:48",
+          "end": "09:06",
+          "best_frames": [
+            "08:52"
+          ],
+          "observation": "Full surface covered in a square blocky pattern. The squares are static, but the reflection inside them changes.",
+          "camera_motion": "static",
+          "card_motion": "tilt_horizontal_vertical",
+          "light_motion": "static",
+          "evidence_strength": 0.7
+        }
+      ],
+      "material_components": [
+        {
+          "component": "printed_base_layer",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Standard print visible underneath."
+        },
+        {
+          "component": "holographic_foil",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Rainbow diffraction present inside the squares."
+        },
+        {
+          "component": "printed_pattern_mask",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Static geometric mask of squares."
+        }
+      ],
+      "affected_regions": {
+        "artwork": 1.0,
+        "name": 1.0,
+        "artwork_border": 1.0,
+        "outer_border": 1.0,
+        "background": 1.0,
+        "stars": 1.0,
+        "attribute": 1.0,
+        "type_line": 1.0,
+        "text_box": 1.0,
+        "atk_def": 1.0,
+        "security_hologram": 0.0,
+        "full_surface": 1.0
+      },
+      "enabled_layers": {
+        "printed_base": true,
+        "dielectric_specular": true,
+        "foil_reflection": true,
+        "clear_coat": true,
+        "diffraction": true,
+        "directional_pattern": false,
+        "sparkles": false,
+        "emboss": false,
+        "normal_mapping": false,
+        "micro_normal": false,
+        "parallax": false,
+        "layered_artwork": false,
+        "metallic_text": false,
+        "full_surface_pattern": true,
+        "silver_foil_layer": false,
+        "gold_foil_layer": false,
+        "security_hologram": false
+      },
+      "angular_response": {
+        "primary_dependencies": [
+          "dot(N, H)"
+        ],
+        "secondary_dependencies": [
+          "dot(N, V)",
+          "dot(N, L)"
+        ],
+        "view_dependent": true,
+        "light_dependent": true,
+        "half_vector_dependent": true,
+        "tangent_dependent": false,
+        "bitangent_dependent": false,
+        "response_description": "Brightness and diffraction color inside the square elements depend on N, V, L, and H. The coordinates of the squares are strictly fixed in UV space."
+      },
+      "pattern": {
+        "type": "mosaic",
+        "fixed_in_uv": true,
+        "randomized_per_frame": false,
+        "orientation_degrees": 0.0,
+        "secondary_orientation_degrees": 90.0,
+        "uv_scale": [
+          12.0,
+          18.0
+        ],
+        "frequency": 30.0,
+        "density": 1.0,
+        "element_shape": "square",
+        "deterministic_seed_required": false,
+        "notes": "Grid of squares. Static geometric mask in UV space. Color and brightness shift inside the mask."
+      },
+      "normalized_parameters": {
+        "foil_reflectivity": 0.7,
+        "foil_opacity": 0.8,
+        "foil_roughness": 0.15,
+        "dielectric_specular": 0.3,
+        "clearcoat_intensity": 0.5,
+        "clearcoat_roughness": 0.1,
+        "rainbow_intensity": 0.9,
+        "rainbow_saturation": 0.85,
+        "base_art_visibility": 0.7,
+        "base_art_darkening": 0.0,
+        "base_art_desaturation": 0.0,
+        "frontal_whitening": 0.0,
+        "grazing_spectrum_strength": 0.0,
+        "sparkle_density": null,
+        "sparkle_sharpness": null,
+        "emboss_mask_strength": null,
+        "normal_strength": null,
+        "micro_normal_strength": null,
+        "view_dependency": 0.8,
+        "light_dependency": 1.0,
+        "fresnel_intensity": 0.6,
+        "anisotropy": 0.0,
+        "pattern_contrast": 1.0,
+        "pattern_opacity": 0.9
+      },
+      "scalar_parameters": {
+        "diffraction_frequency": 4.0,
+        "pattern_frequency": 30.0,
+        "uv_scale_x": 12.0,
+        "uv_scale_y": 18.0,
+        "line_density": null,
+        "sparkle_size_uv": null,
+        "sparkle_cell_count": null,
+        "parallax_scale_uv": null,
+        "layer_depth": null,
+        "height_scale": null,
+        "normal_tile_scale": null,
+        "micro_normal_tile_scale": null,
+        "anti_aliasing_width": 0.02,
+        "pattern_rotation_degrees": 0.0,
+        "groove_rotation_degrees": null,
+        "spectrum_phase_offset": 0.0,
+        "randomized_per_frame": false
+      },
+      "required_textures": [
+        {
+          "texture_id": "tex_albedo",
+          "purpose": "Base printed artwork",
+          "required": true,
+          "format_recommendation": "BC1/DXT1",
+          "color_space": "sRGB",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_pattern_mosaic",
+          "purpose": "Static geometric mask for squares",
+          "required": true,
+          "format_recommendation": "RGBA8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true,
+          "channel_mapping": {
+            "R": "coverage",
+            "G": "local_orientation",
+            "B": "spectrum_phase",
+            "A": "intensity_variation"
+          },
+          "permanent_per_element_data": [
+            "local_orientation",
+            "spectrum_phase",
+            "intensity_variation"
+          ]
+        },
+        {
+          "texture_id": "tex_spectrum_lut",
+          "purpose": "Rainbow color mapping",
+          "required": true,
+          "format_recommendation": "BC1/RGB8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Bilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        }
+      ],
+      "quality_overrides": {
+        "low": {
+          "enabled_layer_overrides": {
+            "diffraction": false
+          },
+          "parameter_overrides": {
+            "pattern_opacity": 0.5
+          }
+        },
+        "medium": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        },
+        "high": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        }
+      },
+      "implementation_notes": [
+        "Do not use time-based or screen-space random for the pattern. It must be locked to the card's UVs.",
+        "The pattern texture acts as a mask. Calculate the diffraction and specular reflection globally, then multiply by the pattern mask."
+      ],
+      "anti_aliasing_notes": [
+        "Must use fwidth, mipmaps, textureGrad, subpixel fade, and LOD-based simplification for the mosaic pattern to prevent moire and shimmering at grazing angles."
+      ],
+      "validation_frames": [
+        {
+          "timestamp": "08:52",
+          "state": "Tilted to reveal squares",
+          "expected_shader_result": "Squares are visible across the entire card except the security hologram. Squares have a rainbow gradient inside them.",
+          "calibration_parameters": [
+            "pattern_opacity",
+            "uv_scale_x",
+            "uv_scale_y"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Exact scale of the squares. Marked as preliminary."
+      ],
+      "additional_capture_requests": [
+        "High-resolution flat scan of the card to extract the exact mosaic pattern mask."
+      ],
+      "spatial_dependencies": [
+        "texture_pattern"
+      ],
+      "randomization": {
+        "randomized_per_frame": false,
+        "time_based_random": false,
+        "seed_space": "UV"
+      },
+      "metallic_text_parameters": {
+        "applicable": false,
+        "color_family": null,
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "border_metal_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "silver_foil_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "gold_foil_parameters": {
+        "applicable": false,
+        "color_family": "gold",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      }
+    },
+    {
+      "rarity_id": "duel_terminal",
+      "display_name": "Duel Terminal",
+      "classification_status": "observed",
+      "confidence": 0.9,
+      "preliminary": true,
+      "reference_segments": [
+        {
+          "file": "video",
+          "start": "09:07",
+          "end": "09:20",
+          "best_frames": [
+            "09:16"
+          ],
+          "observation": "Full surface covered in a uniform dot matrix pattern. The dots are static, but the reflection inside them changes.",
+          "camera_motion": "static",
+          "card_motion": "tilt_horizontal_vertical",
+          "light_motion": "static",
+          "evidence_strength": 0.7
+        }
+      ],
+      "material_components": [
+        {
+          "component": "printed_base_layer",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Standard print visible underneath."
+        },
+        {
+          "component": "holographic_foil",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Rainbow diffraction present inside the dots."
+        },
+        {
+          "component": "printed_pattern_mask",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Static geometric mask of dots."
+        }
+      ],
+      "affected_regions": {
+        "artwork": 1.0,
+        "name": 1.0,
+        "artwork_border": 1.0,
+        "outer_border": 1.0,
+        "background": 1.0,
+        "stars": 1.0,
+        "attribute": 1.0,
+        "type_line": 1.0,
+        "text_box": 1.0,
+        "atk_def": 1.0,
+        "security_hologram": 0.0,
+        "full_surface": 1.0
+      },
+      "enabled_layers": {
+        "printed_base": true,
+        "dielectric_specular": true,
+        "foil_reflection": true,
+        "clear_coat": true,
+        "diffraction": true,
+        "directional_pattern": false,
+        "sparkles": false,
+        "emboss": false,
+        "normal_mapping": false,
+        "micro_normal": false,
+        "parallax": false,
+        "layered_artwork": false,
+        "metallic_text": false,
+        "full_surface_pattern": true,
+        "silver_foil_layer": false,
+        "gold_foil_layer": false,
+        "security_hologram": false
+      },
+      "angular_response": {
+        "primary_dependencies": [
+          "dot(N, H)"
+        ],
+        "secondary_dependencies": [
+          "dot(N, V)",
+          "dot(N, L)"
+        ],
+        "view_dependent": true,
+        "light_dependent": true,
+        "half_vector_dependent": true,
+        "tangent_dependent": false,
+        "bitangent_dependent": false,
+        "response_description": "Brightness and diffraction color inside the dot elements depend on N, V, L, and H. The coordinates of the dots are strictly fixed in UV space."
+      },
+      "pattern": {
+        "type": "duel_terminal",
+        "fixed_in_uv": true,
+        "randomized_per_frame": false,
+        "orientation_degrees": 0.0,
+        "secondary_orientation_degrees": null,
+        "uv_scale": [
+          20.0,
+          30.0
+        ],
+        "frequency": 40.0,
+        "density": 0.5,
+        "element_shape": "circle_dots",
+        "deterministic_seed_required": false,
+        "notes": "Uniform dot matrix. Static geometric mask in UV space. Color and brightness shift inside the mask."
+      },
+      "normalized_parameters": {
+        "foil_reflectivity": 0.7,
+        "foil_opacity": 0.8,
+        "foil_roughness": 0.15,
+        "dielectric_specular": 0.3,
+        "clearcoat_intensity": 0.5,
+        "clearcoat_roughness": 0.1,
+        "rainbow_intensity": 0.9,
+        "rainbow_saturation": 0.85,
+        "base_art_visibility": 0.7,
+        "base_art_darkening": 0.0,
+        "base_art_desaturation": 0.0,
+        "frontal_whitening": 0.0,
+        "grazing_spectrum_strength": 0.0,
+        "sparkle_density": null,
+        "sparkle_sharpness": null,
+        "emboss_mask_strength": null,
+        "normal_strength": null,
+        "micro_normal_strength": null,
+        "view_dependency": 0.8,
+        "light_dependency": 1.0,
+        "fresnel_intensity": 0.6,
+        "anisotropy": 0.0,
+        "pattern_contrast": 1.0,
+        "pattern_opacity": 0.9
+      },
+      "scalar_parameters": {
+        "diffraction_frequency": 4.0,
+        "pattern_frequency": 40.0,
+        "uv_scale_x": 20.0,
+        "uv_scale_y": 30.0,
+        "line_density": null,
+        "sparkle_size_uv": null,
+        "sparkle_cell_count": null,
+        "parallax_scale_uv": null,
+        "layer_depth": null,
+        "height_scale": null,
+        "normal_tile_scale": null,
+        "micro_normal_tile_scale": null,
+        "anti_aliasing_width": 0.02,
+        "pattern_rotation_degrees": 0.0,
+        "groove_rotation_degrees": null,
+        "spectrum_phase_offset": 0.0,
+        "randomized_per_frame": false
+      },
+      "required_textures": [
+        {
+          "texture_id": "tex_albedo",
+          "purpose": "Base printed artwork",
+          "required": true,
+          "format_recommendation": "BC1/DXT1",
+          "color_space": "sRGB",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_pattern_duel_terminal",
+          "purpose": "Static geometric mask for dots",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true,
+          "channel_mapping": {
+            "R": "coverage"
+          }
+        },
+        {
+          "texture_id": "tex_spectrum_lut",
+          "purpose": "Rainbow color mapping",
+          "required": true,
+          "format_recommendation": "BC1/RGB8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Bilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        }
+      ],
+      "quality_overrides": {
+        "low": {
+          "enabled_layer_overrides": {
+            "diffraction": false
+          },
+          "parameter_overrides": {
+            "pattern_opacity": 0.5
+          }
+        },
+        "medium": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        },
+        "high": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        }
+      },
+      "implementation_notes": [
+        "Do not use time-based or screen-space random for the pattern. It must be locked to the card's UVs.",
+        "The pattern texture acts as a mask. Calculate the diffraction and specular reflection globally, then multiply by the pattern mask."
+      ],
+      "anti_aliasing_notes": [
+        "Must use fwidth, mipmaps, textureGrad, subpixel fade, and LOD-based simplification for the dot pattern to prevent moire and shimmering at grazing angles."
+      ],
+      "validation_frames": [
+        {
+          "timestamp": "09:16",
+          "state": "Tilted to reveal dots",
+          "expected_shader_result": "Dots are visible across the entire card except the security hologram. Dots have a rainbow gradient inside them.",
+          "calibration_parameters": [
+            "pattern_opacity",
+            "uv_scale_x",
+            "uv_scale_y"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Exact scale of the dots. Marked as preliminary."
+      ],
+      "additional_capture_requests": [
+        "High-resolution flat scan of the card to extract the exact dot pattern mask."
+      ],
+      "spatial_dependencies": [
+        "texture_pattern"
+      ],
+      "randomization": {
+        "randomized_per_frame": false,
+        "time_based_random": false,
+        "seed_space": "UV"
+      },
+      "metallic_text_parameters": {
+        "applicable": false,
+        "color_family": null,
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "border_metal_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "silver_foil_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "gold_foil_parameters": {
+        "applicable": false,
+        "color_family": "gold",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      }
+    },
+    {
+      "rarity_id": "platinum_rare",
+      "display_name": "Platinum Rare",
+      "classification_status": "observed",
+      "confidence": 0.95,
+      "preliminary": true,
+      "reference_segments": [
+        {
+          "file": "video",
+          "start": "09:21",
+          "end": "10:18",
+          "best_frames": [
+            "09:33"
+          ],
+          "observation": "Entire card surface appears highly metallic and silver. The printed artwork and text are visible but heavily tinted by the underlying silver foil.",
+          "camera_motion": "static",
+          "card_motion": "tilt_horizontal_vertical",
+          "light_motion": "static",
+          "evidence_strength": 0.9
+        }
+      ],
+      "material_components": [
+        {
+          "component": "printed_base_layer",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Printed art is visible but desaturated and darkened by the foil."
+        },
+        {
+          "component": "metallic_foil",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Full surface silver foil. No diffraction or rainbow effect observed."
+        },
+        {
+          "component": "clear_coat",
+          "status": "inferred",
+          "confidence": 0.9,
+          "notes": "Glossy finish over the metallic layer."
+        }
+      ],
+      "affected_regions": {
+        "artwork": 1.0,
+        "name": 1.0,
+        "artwork_border": 1.0,
+        "outer_border": 1.0,
+        "background": 1.0,
+        "stars": 1.0,
+        "attribute": 1.0,
+        "type_line": 1.0,
+        "text_box": 1.0,
+        "atk_def": 1.0,
+        "security_hologram": 0.0,
+        "full_surface": 1.0
+      },
+      "enabled_layers": {
+        "printed_base": true,
+        "dielectric_specular": true,
+        "foil_reflection": true,
+        "clear_coat": true,
+        "diffraction": false,
+        "directional_pattern": false,
+        "sparkles": false,
+        "emboss": false,
+        "normal_mapping": false,
+        "micro_normal": false,
+        "parallax": false,
+        "layered_artwork": false,
+        "metallic_text": false,
+        "full_surface_pattern": false,
+        "silver_foil_layer": true,
+        "gold_foil_layer": false,
+        "security_hologram": false
+      },
+      "angular_response": {
+        "primary_dependencies": [
+          "dot(N, H)"
+        ],
+        "secondary_dependencies": [
+          "dot(N, V)"
+        ],
+        "view_dependent": true,
+        "light_dependent": true,
+        "half_vector_dependent": true,
+        "tangent_dependent": false,
+        "bitangent_dependent": false,
+        "response_description": "Strong, isotropic metallic reflection across the entire surface. The base print acts as a multiply/overlay on top of the silver reflection."
+      },
+      "pattern": {
+        "type": "none",
+        "fixed_in_uv": true,
+        "randomized_per_frame": false,
+        "orientation_degrees": null,
+        "secondary_orientation_degrees": null,
+        "uv_scale": [
+          1.0,
+          1.0
+        ],
+        "frequency": null,
+        "density": null,
+        "element_shape": null,
+        "deterministic_seed_required": false,
+        "notes": "No procedural pattern."
+      },
+      "normalized_parameters": {
+        "foil_reflectivity": 0.95,
+        "foil_opacity": 1.0,
+        "foil_roughness": 0.1,
+        "dielectric_specular": 0.1,
+        "clearcoat_intensity": 0.6,
+        "clearcoat_roughness": 0.05,
+        "rainbow_intensity": 0.0,
+        "rainbow_saturation": 0.0,
+        "base_art_visibility": 0.6,
+        "base_art_darkening": 0.3,
+        "base_art_desaturation": 0.4,
+        "frontal_whitening": 0.0,
+        "grazing_spectrum_strength": 0.0,
+        "sparkle_density": null,
+        "sparkle_sharpness": null,
+        "emboss_mask_strength": null,
+        "normal_strength": null,
+        "micro_normal_strength": null,
+        "view_dependency": 0.5,
+        "light_dependency": 1.0,
+        "fresnel_intensity": 0.9,
+        "anisotropy": 0.0,
+        "pattern_contrast": 0.0,
+        "pattern_opacity": 0.0
+      },
+      "scalar_parameters": {
+        "diffraction_frequency": null,
+        "pattern_frequency": null,
+        "uv_scale_x": null,
+        "uv_scale_y": null,
+        "line_density": null,
+        "sparkle_size_uv": null,
+        "sparkle_cell_count": null,
+        "parallax_scale_uv": null,
+        "layer_depth": null,
+        "height_scale": null,
+        "normal_tile_scale": null,
+        "micro_normal_tile_scale": null,
+        "anti_aliasing_width": null,
+        "pattern_rotation_degrees": null,
+        "groove_rotation_degrees": null,
+        "spectrum_phase_offset": null,
+        "randomized_per_frame": false
+      },
+      "required_textures": [
+        {
+          "texture_id": "tex_albedo",
+          "purpose": "Base printed artwork",
+          "required": true,
+          "format_recommendation": "BC1/DXT1",
+          "color_space": "sRGB",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_mask_platinum_exclusion",
+          "purpose": "Excludes security hologram and any manually verified non-foil regions from the full-surface silver layer",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        }
+      ],
+      "quality_overrides": {
+        "low": {
+          "enabled_layer_overrides": {
+            "clear_coat": false
+          },
+          "parameter_overrides": {}
+        },
+        "medium": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        },
+        "high": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        }
+      },
+      "implementation_notes": [
+        "Do not simply set Metallic=1 on the albedo. The shader must render a silver metallic base layer and composite the albedo on top using a multiply or overlay blend mode to preserve the silver tint.",
+        "The entire card is affected uniformly, so no regional masks are strictly required unless specific areas (like the security hologram) need exclusion."
+      ],
+      "anti_aliasing_notes": [
+        "Standard MSAA/TAA is sufficient."
+      ],
+      "validation_frames": [
+        {
+          "timestamp": "09:33",
+          "state": "Direct light reflection",
+          "expected_shader_result": "The entire card reflects a bright, silver metallic highlight. The underlying art is visible but tinted silver.",
+          "calibration_parameters": [
+            "foil_reflectivity",
+            "base_art_visibility",
+            "base_art_desaturation"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Are there subtle differences in roughness or reflectivity between the artwork, borders, and text box? Assumed uniform based on video."
+      ],
+      "additional_capture_requests": [
+        "Close-up shots comparing the reflection on the artwork vs. the text box to confirm uniformity."
+      ],
+      "spatial_dependencies": [],
+      "randomization": {
+        "randomized_per_frame": false,
+        "time_based_random": false,
+        "seed_space": "UV"
+      },
+      "metallic_text_parameters": {
+        "applicable": false,
+        "color_family": null,
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "border_metal_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "silver_foil_parameters": {
+        "applicable": true,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": 0.95,
+        "roughness": 0.1,
+        "opacity": 1.0,
+        "preliminary": true
+      },
+      "gold_foil_parameters": {
+        "applicable": false,
+        "color_family": "gold",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "platinum_composite": {
+        "silver_layer": "independent_full_surface_layer",
+        "full_surface_exclusion_mask": "tex_mask_platinum_exclusion",
+        "metallic_on_source_albedo": false,
+        "artistic_overlay_required": false,
+        "base_color_composite": "physically_based_tinted_transmittance",
+        "preliminary": true
+      }
+    },
+    {
+      "rarity_id": "collectors_rare",
+      "display_name": "Collector's Rare",
+      "classification_status": "observed",
+      "confidence": 0.9,
+      "preliminary": true,
+      "reference_segments": [
+        {
+          "file": "video",
+          "start": "10:19",
+          "end": "11:17",
+          "best_frames": [
+            "10:26"
+          ],
+          "observation": "Textured, embossed borders and specific artwork elements. Rainbow diffraction present on the foil areas.",
+          "camera_motion": "static",
+          "card_motion": "tilt_horizontal_vertical",
+          "light_motion": "static",
+          "evidence_strength": 0.85
+        }
+      ],
+      "material_components": [
+        {
+          "component": "printed_base_layer",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Standard print."
+        },
+        {
+          "component": "holographic_foil",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Rainbow diffraction on borders and art."
+        },
+        {
+          "component": "embossed_surface",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Physical texture on borders and art."
+        },
+        {
+          "component": "micro_emboss",
+          "status": "inferred",
+          "confidence": 0.8,
+          "notes": "Fine texture within the embossed areas."
+        }
+      ],
+      "affected_regions": {
+        "artwork": 1.0,
+        "name": 1.0,
+        "artwork_border": 1.0,
+        "outer_border": 1.0,
+        "background": 0.0,
+        "stars": 1.0,
+        "attribute": 1.0,
+        "type_line": 0.0,
+        "text_box": 0.0,
+        "atk_def": 0.0,
+        "security_hologram": 0.0,
+        "full_surface": 0.0
+      },
+      "enabled_layers": {
+        "printed_base": true,
+        "dielectric_specular": true,
+        "foil_reflection": true,
+        "clear_coat": true,
+        "diffraction": true,
+        "directional_pattern": false,
+        "sparkles": false,
+        "emboss": true,
+        "normal_mapping": true,
+        "micro_normal": true,
+        "parallax": false,
+        "layered_artwork": false,
+        "metallic_text": true,
+        "full_surface_pattern": false,
+        "silver_foil_layer": false,
+        "gold_foil_layer": false,
+        "security_hologram": false
+      },
+      "angular_response": {
+        "primary_dependencies": [
+          "dot(N, H)"
+        ],
+        "secondary_dependencies": [
+          "dot(N, V)",
+          "dot(V, T)"
+        ],
+        "view_dependent": true,
+        "light_dependent": true,
+        "half_vector_dependent": true,
+        "tangent_dependent": true,
+        "bitangent_dependent": false,
+        "response_description": "Specular and diffraction highlights are heavily distorted by the normal map representing the embossed texture."
+      },
+      "pattern": {
+        "type": "none",
+        "fixed_in_uv": true,
+        "randomized_per_frame": false,
+        "orientation_degrees": null,
+        "secondary_orientation_degrees": null,
+        "uv_scale": [
+          1.0,
+          1.0
+        ],
+        "frequency": null,
+        "density": null,
+        "element_shape": null,
+        "deterministic_seed_required": false,
+        "notes": "No procedural pattern; relies on normal/height maps."
+      },
+      "normalized_parameters": {
+        "foil_reflectivity": 0.85,
+        "foil_opacity": 0.9,
+        "foil_roughness": 0.25,
+        "dielectric_specular": 0.2,
+        "clearcoat_intensity": 0.6,
+        "clearcoat_roughness": 0.1,
+        "rainbow_intensity": 0.9,
+        "rainbow_saturation": 0.8,
+        "base_art_visibility": 0.7,
+        "base_art_darkening": 0.2,
+        "base_art_desaturation": 0.1,
+        "frontal_whitening": 0.0,
+        "grazing_spectrum_strength": 0.0,
+        "sparkle_density": null,
+        "sparkle_sharpness": null,
+        "emboss_mask_strength": 1.0,
+        "normal_strength": 1.0,
+        "micro_normal_strength": 0.6,
+        "view_dependency": 0.7,
+        "light_dependency": 1.0,
+        "fresnel_intensity": 0.8,
+        "anisotropy": 0.2,
+        "pattern_contrast": 0.0,
+        "pattern_opacity": 0.0
+      },
+      "scalar_parameters": {
+        "diffraction_frequency": 5.0,
+        "pattern_frequency": null,
+        "uv_scale_x": 1.0,
+        "uv_scale_y": 1.0,
+        "line_density": null,
+        "sparkle_size_uv": null,
+        "sparkle_cell_count": null,
+        "parallax_scale_uv": null,
+        "layer_depth": null,
+        "height_scale": 0.03,
+        "normal_tile_scale": 1.0,
+        "micro_normal_tile_scale": 30.0,
+        "anti_aliasing_width": null,
+        "pattern_rotation_degrees": null,
+        "groove_rotation_degrees": 0.0,
+        "spectrum_phase_offset": 0.0,
+        "randomized_per_frame": false
+      },
+      "required_textures": [
+        {
+          "texture_id": "tex_albedo",
+          "purpose": "Base printed artwork",
+          "required": true,
+          "format_recommendation": "BC1/DXT1",
+          "color_space": "sRGB",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_mask_art",
+          "purpose": "Isolate artwork for foil/emboss",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        },
+        {
+          "texture_id": "tex_mask_borders",
+          "purpose": "Isolate borders for foil/emboss",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        },
+        {
+          "texture_id": "tex_normal_emboss",
+          "purpose": "Macro physical relief",
+          "required": true,
+          "format_recommendation": "BC5/RG8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        },
+        {
+          "texture_id": "tex_height_map",
+          "purpose": "Displacement/Parallax for emboss",
+          "required": false,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true,
+          "required_for_quality_levels": [
+            "high"
+          ],
+          "source_derivation": "manually_authored_not_albedo_luminance"
+        },
+        {
+          "texture_id": "tex_micro_normal",
+          "purpose": "Fine texture within embossed areas",
+          "required": false,
+          "format_recommendation": "BC5/RG8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        },
+        {
+          "texture_id": "tex_spectrum_lut",
+          "purpose": "Rainbow color mapping",
+          "required": true,
+          "format_recommendation": "BC1/RGB8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Bilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        }
+      ],
+      "quality_overrides": {
+        "low": {
+          "enabled_layer_overrides": {
+            "emboss": false,
+            "normal_mapping": true,
+            "micro_normal": false,
+            "parallax": false
+          },
+          "parameter_overrides": {
+            "height_scale": 0.0
+          }
+        },
+        "medium": {
+          "enabled_layer_overrides": {
+            "emboss": true,
+            "normal_mapping": true,
+            "micro_normal": false,
+            "parallax": false
+          },
+          "parameter_overrides": {
+            "height_scale": 0.0
+          }
+        },
+        "high": {
+          "enabled_layer_overrides": {
+            "emboss": true,
+            "normal_mapping": true,
+            "micro_normal": true,
+            "parallax": true
+          },
+          "parameter_overrides": {
+            "height_scale": 0.03
+          }
+        }
+      },
+      "implementation_notes": [
+        "Requires manually authored normal and height maps; generating them from albedo luminance will not accurately represent the specific embossed areas.",
+        "The rainbow diffraction should be calculated using the modified normal from the normal map."
+      ],
+      "anti_aliasing_notes": [
+        "Normal maps must have mipmaps generated to prevent specular aliasing on the textured borders."
+      ],
+      "validation_frames": [
+        {
+          "timestamp": "10:26",
+          "state": "Tilted to show border texture",
+          "expected_shader_result": "Borders and specific art elements show physical depth and texture, catching light and rainbow diffraction on the ridges.",
+          "calibration_parameters": [
+            "normal_strength",
+            "height_scale"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Does the rainbow effect exist in the recesses of the emboss, or only on the raised portions? Assumed on both, modulated by the normal map.",
+        "The source supplied one shared emboss baseline; independent artwork/border calibration is still required."
+      ],
+      "additional_capture_requests": [
+        "Macro shots of the border texture to determine the exact pattern of the micro-embossing."
+      ],
+      "spatial_dependencies": [
+        "normal_map"
+      ],
+      "randomization": {
+        "randomized_per_frame": false,
+        "time_based_random": false,
+        "seed_space": "UV"
+      },
+      "metallic_text_parameters": {
+        "applicable": false,
+        "color_family": null,
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "border_metal_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "silver_foil_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "gold_foil_parameters": {
+        "applicable": false,
+        "color_family": "gold",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "artwork_emboss": {
+        "emboss_strength": 1.0,
+        "height_scale": 0.03,
+        "normal_strength": 1.0,
+        "micro_normal_strength": 0.6,
+        "preliminary": true
+      },
+      "border_emboss": {
+        "emboss_strength": 1.0,
+        "height_scale": 0.03,
+        "normal_strength": 1.0,
+        "micro_normal_strength": 0.6,
+        "preliminary": true
+      }
+    },
+    {
+      "rarity_id": "quarter_century_secret_rare",
+      "display_name": "Quarter Century Secret Rare",
+      "classification_status": "observed",
+      "confidence": 0.95,
+      "preliminary": true,
+      "reference_segments": [
+        {
+          "file": "video",
+          "start": "12:40",
+          "end": "14:17",
+          "best_frames": [
+            "13:04"
+          ],
+          "observation": "Full surface orthogonal grid, dense sparkles, and a specific 25th Anniversary watermark in the text box.",
+          "camera_motion": "static",
+          "card_motion": "tilt_horizontal_vertical",
+          "light_motion": "static",
+          "evidence_strength": 0.95
+        }
+      ],
+      "material_components": [
+        {
+          "component": "full_surface_overlay",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Foil covers the entire card."
+        },
+        {
+          "component": "directional_foil_grooves",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Orthogonal grid pattern."
+        },
+        {
+          "component": "deterministic_micro_sparkles",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "Dense sparkles across the surface."
+        },
+        {
+          "component": "printed_pattern_mask",
+          "status": "observed",
+          "confidence": 1.0,
+          "notes": "25th Anniversary watermark."
+        }
+      ],
+      "affected_regions": {
+        "artwork": 1.0,
+        "name": 1.0,
+        "artwork_border": 1.0,
+        "outer_border": 1.0,
+        "background": 1.0,
+        "stars": 1.0,
+        "attribute": 1.0,
+        "type_line": 1.0,
+        "text_box": 1.0,
+        "atk_def": 1.0,
+        "security_hologram": 0.0,
+        "full_surface": 1.0
+      },
+      "enabled_layers": {
+        "printed_base": true,
+        "dielectric_specular": true,
+        "foil_reflection": true,
+        "clear_coat": true,
+        "diffraction": true,
+        "directional_pattern": true,
+        "sparkles": true,
+        "emboss": false,
+        "normal_mapping": false,
+        "micro_normal": false,
+        "parallax": false,
+        "layered_artwork": false,
+        "metallic_text": true,
+        "full_surface_pattern": false,
+        "silver_foil_layer": false,
+        "gold_foil_layer": false,
+        "security_hologram": false
+      },
+      "angular_response": {
+        "primary_dependencies": [
+          "dot(N, H)",
+          "dot(T, H)",
+          "dot(B, H)"
+        ],
+        "secondary_dependencies": [
+          "dot(N, V)"
+        ],
+        "view_dependent": true,
+        "light_dependent": true,
+        "half_vector_dependent": true,
+        "tangent_dependent": true,
+        "bitangent_dependent": true,
+        "response_description": "Complex combination of orthogonal anisotropic highlights (grid) and procedurally generated micro-normals (sparkles). Watermark has a distinct reflection."
+      },
+      "pattern": {
+        "type": "orthogonal_grid",
+        "fixed_in_uv": true,
+        "randomized_per_frame": false,
+        "orientation_degrees": 0.0,
+        "secondary_orientation_degrees": 90.0,
+        "uv_scale": [
+          20.0,
+          20.0
+        ],
+        "frequency": 100.0,
+        "density": 1.0,
+        "element_shape": "grid",
+        "deterministic_seed_required": true,
+        "notes": "Grid lines must be calculated procedurally. Sparkles require a deterministic UV hash."
+      },
+      "normalized_parameters": {
+        "foil_reflectivity": 0.9,
+        "foil_opacity": 0.75,
+        "foil_roughness": 0.1,
+        "dielectric_specular": 0.2,
+        "clearcoat_intensity": 0.8,
+        "clearcoat_roughness": 0.05,
+        "rainbow_intensity": 0.85,
+        "rainbow_saturation": 0.9,
+        "base_art_visibility": 0.75,
+        "base_art_darkening": 0.0,
+        "base_art_desaturation": 0.0,
+        "frontal_whitening": 0.1,
+        "grazing_spectrum_strength": 0.0,
+        "sparkle_density": 0.9,
+        "sparkle_sharpness": 0.95,
+        "emboss_mask_strength": 0.0,
+        "normal_strength": 0.0,
+        "micro_normal_strength": 0.0,
+        "view_dependency": 0.9,
+        "light_dependency": 1.0,
+        "fresnel_intensity": 0.7,
+        "anisotropy": 0.8,
+        "pattern_contrast": 0.7,
+        "pattern_opacity": 0.6
+      },
+      "scalar_parameters": {
+        "diffraction_frequency": 15.0,
+        "pattern_frequency": 100.0,
+        "uv_scale_x": 1.0,
+        "uv_scale_y": 1.0,
+        "line_density": 1.0,
+        "sparkle_size_uv": 0.002,
+        "sparkle_cell_count": 600.0,
+        "parallax_scale_uv": null,
+        "layer_depth": null,
+        "height_scale": null,
+        "normal_tile_scale": null,
+        "micro_normal_tile_scale": null,
+        "anti_aliasing_width": 0.01,
+        "pattern_rotation_degrees": 0.0,
+        "groove_rotation_degrees": 0.0,
+        "spectrum_phase_offset": 0.5,
+        "randomized_per_frame": false
+      },
+      "required_textures": [
+        {
+          "texture_id": "tex_albedo",
+          "purpose": "Base printed artwork",
+          "required": true,
+          "format_recommendation": "BC1/DXT1",
+          "color_space": "sRGB",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_mask_qc_watermark",
+          "purpose": "Separate Quarter Century watermark mask; does not redefine text-box coverage",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        },
+        {
+          "texture_id": "tex_spectrum_lut",
+          "purpose": "Rainbow color mapping",
+          "required": true,
+          "format_recommendation": "BC1/RGB8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Bilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        }
+      ],
+      "quality_overrides": {
+        "low": {
+          "enabled_layer_overrides": {
+            "sparkles": false,
+            "directional_pattern": false
+          },
+          "parameter_overrides": {}
+        },
+        "medium": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {
+            "sparkle_density": 0.5,
+            "pattern_opacity": 0.3
+          }
+        },
+        "high": {
+          "enabled_layer_overrides": {},
+          "parameter_overrides": {}
+        }
+      },
+      "implementation_notes": [
+        "Similar to Starlight Rare, but requires the addition of the watermark mask.",
+        "The watermark should have a different reflective property (e.g., higher metallic, different roughness) than the surrounding text box.",
+        "Sparkles must be generated via a deterministic UV hash to assign a pseudo-random normal to each cell. Do not use a single dot(N,H) for all sparkles.",
+        "For the orthogonal grid, calculate horizontal and vertical components separately and combine them, rather than just using max()."
+      ],
+      "anti_aliasing_notes": [
+        "High risk of temporal flicker from sparkles and moire from the grid. Use fwidth() for procedural lines. Implement LOD-based sparkle reduction (fade out sparkles based on distance/mip level) and subpixel fade. TAA is highly recommended."
+      ],
+      "validation_frames": [
+        {
+          "timestamp": "13:04",
+          "state": "Tilted to show watermark and sparkles",
+          "expected_shader_result": "Dense sparkles and grid visible across the card. The 25th Anniversary logo is clearly visible in the text box.",
+          "calibration_parameters": [
+            "sparkle_density",
+            "pattern_contrast"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Are there any other differences between Starlight and QC besides the watermark? Assumed no based on current observation."
+      ],
+      "additional_capture_requests": [
+        "Side-by-side comparison of Starlight and QC under identical lighting to confirm if sparkle density or grid frequency differs."
+      ],
+      "spatial_dependencies": [
+        "hash(UV)",
+        "deterministic UV seed",
+        "permanent pseudo-random micro-normal per sparkle cell"
+      ],
+      "randomization": {
+        "randomized_per_frame": false,
+        "time_based_random": false,
+        "seed_space": "UV"
+      },
+      "metallic_text_parameters": {
+        "applicable": false,
+        "color_family": null,
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "border_metal_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "silver_foil_parameters": {
+        "applicable": false,
+        "color_family": "silver",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "gold_foil_parameters": {
+        "applicable": false,
+        "color_family": "gold",
+        "color_linear": null,
+        "reflectivity": null,
+        "roughness": null,
+        "opacity": null,
+        "preliminary": true
+      },
+      "prismatic_components": {
+        "horizontal": {
+          "intensity": null,
+          "preliminary": true
+        },
+        "vertical": {
+          "intensity": null,
+          "preliminary": true
+        },
+        "junctions": {
+          "intensity": null,
+          "boost": null,
+          "preliminary": true
+        },
+        "combination_rule": "independent_components_not_max_only"
+      },
+      "quarter_century_parameters": {
+        "horizontal_component_intensity": null,
+        "vertical_component_intensity": null,
+        "junction_boost": null,
+        "angular_dependencies": [
+          "dot(N, H)",
+          "dot(T, H)",
+          "dot(B, H)",
+          "dot(N, V)"
+        ],
+        "deterministic_uv_seed": true,
+        "permanent_pseudo_random_micro_normal_per_sparkle_cell": true,
+        "randomized_per_frame": false,
+        "watermark_mask": "tex_mask_qc_watermark",
+        "preliminary": true
+      }
+    }
+  ],
+  "texture_inventory": {
+    "tex_albedo": {
+      "texture_id": "tex_albedo",
+      "color_space": "sRGB",
+      "used_by": [
+        "rare",
+        "speed_duel_prismatic_secret_rare",
+        "platinum_secret_rare",
+        "gold_ultra_rare",
+        "gold_movie_pack",
+        "starfoil_rare",
+        "shatterfoil_rare",
+        "mosaic_rare",
+        "duel_terminal",
+        "platinum_rare",
+        "collectors_rare",
+        "quarter_century_secret_rare"
+      ],
+      "required_by": [
+        "rare",
+        "speed_duel_prismatic_secret_rare",
+        "platinum_secret_rare",
+        "gold_ultra_rare",
+        "gold_movie_pack",
+        "starfoil_rare",
+        "shatterfoil_rare",
+        "mosaic_rare",
+        "duel_terminal",
+        "platinum_rare",
+        "collectors_rare",
+        "quarter_century_secret_rare"
+      ],
+      "definitions": [
+        {
+          "texture_id": "tex_albedo",
+          "purpose": "Base printed artwork and text",
+          "required": true,
+          "format_recommendation": "BC1/DXT1",
+          "color_space": "sRGB",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_albedo",
+          "purpose": "Base printed artwork",
+          "required": true,
+          "format_recommendation": "BC1/DXT1",
+          "color_space": "sRGB",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": false
+        }
+      ]
+    },
+    "tex_mask_name": {
+      "texture_id": "tex_mask_name",
+      "color_space": "Linear",
+      "used_by": [
+        "rare",
+        "ultra_rare",
+        "prismatic_secret_rare"
+      ],
+      "required_by": [
+        "rare",
+        "ultra_rare",
+        "prismatic_secret_rare"
+      ],
+      "definitions": [
+        {
+          "texture_id": "tex_mask_name",
+          "purpose": "Isolates the card name for metallic rendering",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Bilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_mask_name",
+          "purpose": "Isolates name for gold metallic effect",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Bilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_mask_name",
+          "purpose": "Isolate name",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Bilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        }
+      ]
+    },
+    "tex_mask_art": {
+      "texture_id": "tex_mask_art",
+      "color_space": "Linear",
+      "used_by": [
+        "super_rare",
+        "ultra_rare",
+        "prismatic_secret_rare",
+        "platinum_secret_rare",
+        "gold_ultra_rare",
+        "gold_movie_pack",
+        "collectors_rare"
+      ],
+      "required_by": [
+        "super_rare",
+        "ultra_rare",
+        "prismatic_secret_rare",
+        "platinum_secret_rare",
+        "gold_ultra_rare",
+        "gold_movie_pack",
+        "collectors_rare"
+      ],
+      "definitions": [
+        {
+          "texture_id": "tex_mask_art",
+          "purpose": "Isolates the artwork box for the foil effect",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Bilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_mask_art",
+          "purpose": "Isolates artwork for holo effect",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Bilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_mask_art",
+          "purpose": "Isolate artwork",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Bilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_mask_art",
+          "purpose": "Isolate artwork for diagonal foil",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_mask_art",
+          "purpose": "Isolate artwork for holo effect",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_mask_art",
+          "purpose": "Isolate artwork for foil/emboss",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        }
+      ]
+    },
+    "tex_spectrum_lut": {
+      "texture_id": "tex_spectrum_lut",
+      "color_space": "Linear",
+      "used_by": [
+        "super_rare",
+        "ultra_rare",
+        "prismatic_secret_rare",
+        "speed_duel_prismatic_secret_rare",
+        "platinum_secret_rare",
+        "gold_ultra_rare",
+        "gold_movie_pack",
+        "starfoil_rare",
+        "shatterfoil_rare",
+        "mosaic_rare",
+        "duel_terminal",
+        "collectors_rare",
+        "quarter_century_secret_rare"
+      ],
+      "required_by": [
+        "super_rare",
+        "ultra_rare",
+        "prismatic_secret_rare",
+        "speed_duel_prismatic_secret_rare",
+        "platinum_secret_rare",
+        "gold_ultra_rare",
+        "gold_movie_pack",
+        "starfoil_rare",
+        "shatterfoil_rare",
+        "mosaic_rare",
+        "duel_terminal",
+        "collectors_rare",
+        "quarter_century_secret_rare"
+      ],
+      "definitions": [
+        {
+          "texture_id": "tex_spectrum_lut",
+          "purpose": "Maps angular data to rainbow colors",
+          "required": true,
+          "format_recommendation": "BC1/RGB8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Bilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        },
+        {
+          "texture_id": "tex_spectrum_lut",
+          "purpose": "Rainbow color mapping",
+          "required": true,
+          "format_recommendation": "BC1/RGB8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": false,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Bilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        }
+      ]
+    },
+    "tex_mask_art_name": {
+      "texture_id": "tex_mask_art_name",
+      "color_space": "Linear",
+      "used_by": [
+        "speed_duel_prismatic_secret_rare"
+      ],
+      "required_by": [
+        "speed_duel_prismatic_secret_rare"
+      ],
+      "definitions": [
+        {
+          "texture_id": "tex_mask_art_name",
+          "purpose": "Isolate artwork and name for foil",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        }
+      ]
+    },
+    "tex_mask_watermark": {
+      "texture_id": "tex_mask_watermark",
+      "color_space": "Linear",
+      "used_by": [
+        "speed_duel_prismatic_secret_rare"
+      ],
+      "required_by": [
+        "speed_duel_prismatic_secret_rare"
+      ],
+      "definitions": [
+        {
+          "texture_id": "tex_mask_watermark",
+          "purpose": "Isolate Speed Duel watermark in text box",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        }
+      ]
+    },
+    "tex_mask_borders": {
+      "texture_id": "tex_mask_borders",
+      "color_space": "Linear",
+      "used_by": [
+        "platinum_secret_rare",
+        "collectors_rare"
+      ],
+      "required_by": [
+        "platinum_secret_rare",
+        "collectors_rare"
+      ],
+      "definitions": [
+        {
+          "texture_id": "tex_mask_borders",
+          "purpose": "Isolate borders for silver foil",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        },
+        {
+          "texture_id": "tex_mask_borders",
+          "purpose": "Isolate borders for foil/emboss",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        }
+      ]
+    },
+    "tex_mask_gold_elements": {
+      "texture_id": "tex_mask_gold_elements",
+      "color_space": "Linear",
+      "used_by": [
+        "gold_ultra_rare",
+        "gold_movie_pack"
+      ],
+      "required_by": [
+        "gold_ultra_rare",
+        "gold_movie_pack"
+      ],
+      "definitions": [
+        {
+          "texture_id": "tex_mask_gold_elements",
+          "purpose": "Isolate borders, stars, attribute for gold foil",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": true,
+          "manual_authoring_required": false
+        }
+      ]
+    },
+    "tex_pattern_starfoil": {
+      "texture_id": "tex_pattern_starfoil",
+      "color_space": "Linear",
+      "used_by": [
+        "starfoil_rare"
+      ],
+      "required_by": [
+        "starfoil_rare"
+      ],
+      "definitions": [
+        {
+          "texture_id": "tex_pattern_starfoil",
+          "purpose": "Static geometric mask for stars",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true,
+          "channel_mapping": {
+            "R": "coverage"
+          }
+        }
+      ]
+    },
+    "tex_pattern_shatterfoil": {
+      "texture_id": "tex_pattern_shatterfoil",
+      "color_space": "Linear",
+      "used_by": [
+        "shatterfoil_rare"
+      ],
+      "required_by": [
+        "shatterfoil_rare"
+      ],
+      "definitions": [
+        {
+          "texture_id": "tex_pattern_shatterfoil",
+          "purpose": "Static geometric mask for shattered glass",
+          "required": true,
+          "format_recommendation": "RGBA8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true,
+          "channel_mapping": {
+            "R": "coverage",
+            "G": "local_orientation",
+            "B": "spectrum_phase",
+            "A": "intensity_variation"
+          },
+          "permanent_per_element_data": [
+            "local_orientation",
+            "spectrum_phase",
+            "intensity_variation"
+          ]
+        }
+      ]
+    },
+    "tex_pattern_mosaic": {
+      "texture_id": "tex_pattern_mosaic",
+      "color_space": "Linear",
+      "used_by": [
+        "mosaic_rare"
+      ],
+      "required_by": [
+        "mosaic_rare"
+      ],
+      "definitions": [
+        {
+          "texture_id": "tex_pattern_mosaic",
+          "purpose": "Static geometric mask for squares",
+          "required": true,
+          "format_recommendation": "RGBA8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true,
+          "channel_mapping": {
+            "R": "coverage",
+            "G": "local_orientation",
+            "B": "spectrum_phase",
+            "A": "intensity_variation"
+          },
+          "permanent_per_element_data": [
+            "local_orientation",
+            "spectrum_phase",
+            "intensity_variation"
+          ]
+        }
+      ]
+    },
+    "tex_pattern_duel_terminal": {
+      "texture_id": "tex_pattern_duel_terminal",
+      "color_space": "Linear",
+      "used_by": [
+        "duel_terminal"
+      ],
+      "required_by": [
+        "duel_terminal"
+      ],
+      "definitions": [
+        {
+          "texture_id": "tex_pattern_duel_terminal",
+          "purpose": "Static geometric mask for dots",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true,
+          "channel_mapping": {
+            "R": "coverage"
+          }
+        }
+      ]
+    },
+    "tex_mask_platinum_exclusion": {
+      "texture_id": "tex_mask_platinum_exclusion",
+      "color_space": "Linear",
+      "used_by": [
+        "platinum_rare"
+      ],
+      "required_by": [
+        "platinum_rare"
+      ],
+      "definitions": [
+        {
+          "texture_id": "tex_mask_platinum_exclusion",
+          "purpose": "Excludes security hologram and any manually verified non-foil regions from the full-surface silver layer",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        }
+      ]
+    },
+    "tex_normal_emboss": {
+      "texture_id": "tex_normal_emboss",
+      "color_space": "Linear",
+      "used_by": [
+        "collectors_rare"
+      ],
+      "required_by": [
+        "collectors_rare"
+      ],
+      "definitions": [
+        {
+          "texture_id": "tex_normal_emboss",
+          "purpose": "Macro physical relief",
+          "required": true,
+          "format_recommendation": "BC5/RG8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        }
+      ]
+    },
+    "tex_height_map": {
+      "texture_id": "tex_height_map",
+      "color_space": "Linear",
+      "used_by": [
+        "collectors_rare"
+      ],
+      "required_by": [],
+      "definitions": [
+        {
+          "texture_id": "tex_height_map",
+          "purpose": "Displacement/Parallax for emboss",
+          "required": false,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true,
+          "required_for_quality_levels": [
+            "high"
+          ],
+          "source_derivation": "manually_authored_not_albedo_luminance"
+        }
+      ]
+    },
+    "tex_micro_normal": {
+      "texture_id": "tex_micro_normal",
+      "color_space": "Linear",
+      "used_by": [
+        "collectors_rare"
+      ],
+      "required_by": [],
+      "definitions": [
+        {
+          "texture_id": "tex_micro_normal",
+          "purpose": "Fine texture within embossed areas",
+          "required": false,
+          "format_recommendation": "BC5/RG8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Repeat",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        }
+      ]
+    },
+    "tex_mask_qc_watermark": {
+      "texture_id": "tex_mask_qc_watermark",
+      "color_space": "Linear",
+      "used_by": [
+        "quarter_century_secret_rare"
+      ],
+      "required_by": [
+        "quarter_century_secret_rare"
+      ],
+      "definitions": [
+        {
+          "texture_id": "tex_mask_qc_watermark",
+          "purpose": "Separate Quarter Century watermark mask; does not redefine text-box coverage",
+          "required": true,
+          "format_recommendation": "R8",
+          "color_space": "Linear",
+          "bit_depth": 8,
+          "mipmaps": true,
+          "wrap_mode": "Clamp",
+          "filter_mode": "Trilinear",
+          "auto_generated": false,
+          "manual_authoring_required": true
+        }
+      ]
+    }
+  },
+  "rarity_layer_matrix": {
+    "rare": {
+      "printed_base": true,
+      "dielectric_specular": true,
+      "foil_reflection": false,
+      "clear_coat": true,
+      "diffraction": false,
+      "directional_pattern": false,
+      "sparkles": false,
+      "emboss": false,
+      "normal_mapping": false,
+      "micro_normal": false,
+      "parallax": false,
+      "layered_artwork": false,
+      "metallic_text": true,
+      "full_surface_pattern": false,
+      "silver_foil_layer": true,
+      "gold_foil_layer": false,
+      "security_hologram": false
+    },
+    "super_rare": {
+      "printed_base": true,
+      "dielectric_specular": true,
+      "foil_reflection": true,
+      "clear_coat": true,
+      "diffraction": true,
+      "directional_pattern": false,
+      "sparkles": false,
+      "emboss": false,
+      "normal_mapping": false,
+      "micro_normal": false,
+      "parallax": false,
+      "layered_artwork": false,
+      "metallic_text": false,
+      "full_surface_pattern": false,
+      "silver_foil_layer": false,
+      "gold_foil_layer": false,
+      "security_hologram": false
+    },
+    "ultra_rare": {
+      "printed_base": true,
+      "dielectric_specular": true,
+      "foil_reflection": true,
+      "clear_coat": true,
+      "diffraction": true,
+      "directional_pattern": false,
+      "sparkles": false,
+      "emboss": false,
+      "normal_mapping": false,
+      "micro_normal": false,
+      "parallax": false,
+      "layered_artwork": false,
+      "metallic_text": true,
+      "full_surface_pattern": false,
+      "silver_foil_layer": false,
+      "gold_foil_layer": true,
+      "security_hologram": false
+    },
+    "prismatic_secret_rare": {
+      "printed_base": true,
+      "dielectric_specular": true,
+      "foil_reflection": true,
+      "clear_coat": true,
+      "diffraction": true,
+      "directional_pattern": true,
+      "sparkles": false,
+      "emboss": false,
+      "normal_mapping": false,
+      "micro_normal": false,
+      "parallax": false,
+      "layered_artwork": false,
+      "metallic_text": true,
+      "full_surface_pattern": false,
+      "silver_foil_layer": false,
+      "gold_foil_layer": false,
+      "security_hologram": false
+    },
+    "speed_duel_prismatic_secret_rare": {
+      "printed_base": true,
+      "dielectric_specular": true,
+      "foil_reflection": true,
+      "clear_coat": true,
+      "diffraction": true,
+      "directional_pattern": true,
+      "sparkles": false,
+      "emboss": false,
+      "normal_mapping": false,
+      "micro_normal": false,
+      "parallax": false,
+      "layered_artwork": false,
+      "metallic_text": true,
+      "full_surface_pattern": false,
+      "silver_foil_layer": false,
+      "gold_foil_layer": false,
+      "security_hologram": false
+    },
+    "platinum_secret_rare": {
+      "printed_base": true,
+      "dielectric_specular": true,
+      "foil_reflection": true,
+      "clear_coat": true,
+      "diffraction": true,
+      "directional_pattern": true,
+      "sparkles": false,
+      "emboss": false,
+      "normal_mapping": false,
+      "micro_normal": false,
+      "parallax": false,
+      "layered_artwork": false,
+      "metallic_text": true,
+      "full_surface_pattern": false,
+      "silver_foil_layer": true,
+      "gold_foil_layer": false,
+      "security_hologram": false
+    },
+    "gold_ultra_rare": {
+      "printed_base": true,
+      "dielectric_specular": true,
+      "foil_reflection": true,
+      "clear_coat": true,
+      "diffraction": true,
+      "directional_pattern": false,
+      "sparkles": false,
+      "emboss": false,
+      "normal_mapping": false,
+      "micro_normal": false,
+      "parallax": false,
+      "layered_artwork": false,
+      "metallic_text": true,
+      "full_surface_pattern": false,
+      "silver_foil_layer": false,
+      "gold_foil_layer": true,
+      "security_hologram": false
+    },
+    "gold_movie_pack": {
+      "printed_base": true,
+      "dielectric_specular": true,
+      "foil_reflection": true,
+      "clear_coat": true,
+      "diffraction": true,
+      "directional_pattern": true,
+      "sparkles": false,
+      "emboss": false,
+      "normal_mapping": false,
+      "micro_normal": false,
+      "parallax": false,
+      "layered_artwork": false,
+      "metallic_text": true,
+      "full_surface_pattern": false,
+      "silver_foil_layer": false,
+      "gold_foil_layer": true,
+      "security_hologram": false
+    },
+    "starfoil_rare": {
+      "printed_base": true,
+      "dielectric_specular": true,
+      "foil_reflection": true,
+      "clear_coat": true,
+      "diffraction": true,
+      "directional_pattern": false,
+      "sparkles": false,
+      "emboss": false,
+      "normal_mapping": false,
+      "micro_normal": false,
+      "parallax": false,
+      "layered_artwork": false,
+      "metallic_text": false,
+      "full_surface_pattern": true,
+      "silver_foil_layer": false,
+      "gold_foil_layer": false,
+      "security_hologram": false
+    },
+    "shatterfoil_rare": {
+      "printed_base": true,
+      "dielectric_specular": true,
+      "foil_reflection": true,
+      "clear_coat": true,
+      "diffraction": true,
+      "directional_pattern": false,
+      "sparkles": false,
+      "emboss": false,
+      "normal_mapping": false,
+      "micro_normal": false,
+      "parallax": false,
+      "layered_artwork": false,
+      "metallic_text": false,
+      "full_surface_pattern": true,
+      "silver_foil_layer": false,
+      "gold_foil_layer": false,
+      "security_hologram": false
+    },
+    "mosaic_rare": {
+      "printed_base": true,
+      "dielectric_specular": true,
+      "foil_reflection": true,
+      "clear_coat": true,
+      "diffraction": true,
+      "directional_pattern": false,
+      "sparkles": false,
+      "emboss": false,
+      "normal_mapping": false,
+      "micro_normal": false,
+      "parallax": false,
+      "layered_artwork": false,
+      "metallic_text": false,
+      "full_surface_pattern": true,
+      "silver_foil_layer": false,
+      "gold_foil_layer": false,
+      "security_hologram": false
+    },
+    "duel_terminal": {
+      "printed_base": true,
+      "dielectric_specular": true,
+      "foil_reflection": true,
+      "clear_coat": true,
+      "diffraction": true,
+      "directional_pattern": false,
+      "sparkles": false,
+      "emboss": false,
+      "normal_mapping": false,
+      "micro_normal": false,
+      "parallax": false,
+      "layered_artwork": false,
+      "metallic_text": false,
+      "full_surface_pattern": true,
+      "silver_foil_layer": false,
+      "gold_foil_layer": false,
+      "security_hologram": false
+    },
+    "platinum_rare": {
+      "printed_base": true,
+      "dielectric_specular": true,
+      "foil_reflection": true,
+      "clear_coat": true,
+      "diffraction": false,
+      "directional_pattern": false,
+      "sparkles": false,
+      "emboss": false,
+      "normal_mapping": false,
+      "micro_normal": false,
+      "parallax": false,
+      "layered_artwork": false,
+      "metallic_text": false,
+      "full_surface_pattern": false,
+      "silver_foil_layer": true,
+      "gold_foil_layer": false,
+      "security_hologram": false
+    },
+    "collectors_rare": {
+      "printed_base": true,
+      "dielectric_specular": true,
+      "foil_reflection": true,
+      "clear_coat": true,
+      "diffraction": true,
+      "directional_pattern": false,
+      "sparkles": false,
+      "emboss": true,
+      "normal_mapping": true,
+      "micro_normal": true,
+      "parallax": false,
+      "layered_artwork": false,
+      "metallic_text": true,
+      "full_surface_pattern": false,
+      "silver_foil_layer": false,
+      "gold_foil_layer": false,
+      "security_hologram": false
+    },
+    "quarter_century_secret_rare": {
+      "printed_base": true,
+      "dielectric_specular": true,
+      "foil_reflection": true,
+      "clear_coat": true,
+      "diffraction": true,
+      "directional_pattern": true,
+      "sparkles": true,
+      "emboss": false,
+      "normal_mapping": false,
+      "micro_normal": false,
+      "parallax": false,
+      "layered_artwork": false,
+      "metallic_text": true,
+      "full_surface_pattern": false,
+      "silver_foil_layer": false,
+      "gold_foil_layer": false,
+      "security_hologram": false
+    }
+  },
+  "validation_plan": {
+    "schema": "normalized_schema.json",
+    "validator": "validate_spec.py",
+    "checks": [
+      "root sections and required rarity fields",
+      "unique rarity_id",
+      "covered_rarities parity",
+      "normalized parameter ranges",
+      "stable randomization",
+      "texture color spaces",
+      "mipmap filtering",
+      "mandatory rarity-specific normalizations"
+    ],
+    "visual_reference_priority": "video_and_still_frames_override_approximate_initial_parameters"
+  },
+  "coding_agent_questions": [
+    "What are the exact calibrated linear colors and roughness values for each independent metallic region?",
+    "Which source frames or flat scans will provide authored Shatterfoil and Mosaic RGBA pattern data?",
+    "What are the calibrated horizontal, vertical, and junction intensities for Prismatic and Quarter Century presets?",
+    "Which manually authored height maps are approved for Collector's Rare High quality?"
+  ],
+  "merge_metadata": {
+    "source_file_count": 1,
+    "json_document_count": 4,
+    "extracted_rarity_object_count": 15,
+    "unique_rarity_count": 15,
+    "duplicate_rarity_ids": [],
+    "conflicts": []
+  }
+}
